@@ -1,0 +1,35 @@
+{% extends "AdminMaster.html" %}
+{% block section %}
+<title>Review Management</title>
+<link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css" rel="stylesheet" id="bootstrap-css">
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+   <div class="row">
+   <div class="col-md-12">
+       <table class="table table-response table-stripped">
+       <thead class="thead-dark">
+           <tr>
+               <th>Name</th>
+               <th>Rating Star</th>
+               <th>Profile</th>
+               <th>Comments</th>
+               <th>Delete</th>
+           </tr>
+           </thead>
+       <tbody>
+           {% for i in data %}
+               <tr>
+               <td>{{ i.name }}</td>
+                <td>{{ i.star }}</td>
+                <td><img src="../{{ i.profile }}" height="100" width="100"></td>
+                <td>{{ i.comments }}</td>
+                <td><a href="#"><span class="fa fa-trash" style="color: red;font-size: 45px;"></span></a></td>
+               </tr>
+               </tbody>
+           {% endfor %}
+       </table>
+   </div>
+   </div>
+
+{% endblock %}

@@ -1,0 +1,3369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/64fad5e8a91e863a5c125823/1h9pt76nt';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Tourism Project</title>
+     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+<link href="//maxcdn.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css" rel="stylesheet" id="bootstrap-css">
+<script src="//maxcdn.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js"></script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    <!-- Style Css Link -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Style Css Link -->
+
+    <!-- Font Awesome Cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+     <link rel='stylesheet' href='https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css'>
+    <!-- Font Awesome Cdn -->
+
+    <!-- Google Font links -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@500&display=swap" rel="stylesheet">
+    <!-- Google Font links -->
+<style>
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    scroll-behavior: smooth;
+    font-family: 'Josefin Sans', sans-serif;
+}
+html::-webkit-scrollbar-track{
+    background: transparent;
+}
+html::-webkit-scrollbar-thumb{
+    background: #f4f5fb;
+    border-radius: 10px;
+}
+html::-webkit-scrollbar{
+    width: 10px;
+}
+body{
+
+}
+
+/* Header Start */
+.header{
+    background: transparent;
+    width: 100%;
+
+}
+.header nav{
+    position: relative;
+    display: flex;
+    margin: 0 ;
+    height: 70px;
+align-items: center;
+
+
+}
+nav .content{
+    display: flex;
+    align-items: center;
+
+
+}
+nav .content .links{
+
+    display: flex;
+}
+nav .content .links a img{
+    width: 30px;
+}
+nav .content .links li{
+    list-style: none;
+    line-height: 70px;
+}
+nav .content .links li a,
+nav .content .links li label{
+    color: #f4f5fb;
+    font-size: 18px;
+    padding: 5px;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+.fa-classic, .fa-regular, .fa-solid, .far, .fas {
+    color: black;
+    font-size: 1.4rem;
+    letter-spacing: 9px;
+    font-family: "Font Awesome 6 Free";
+}
+.content .links li label{
+    display: none;
+}
+nav .content .links li a:hover,
+nav .content .links li label:hover{
+
+    background: pink;
+}
+
+.fa-cc-visa:before {
+    content: "\f1f0";
+    letter-spacing: 5px;
+}
+nav .content .links li a, nav .content .links li label {
+    color: black;
+    font-size: 18px;
+    padding: 5px 15px;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+.header .search-icon,
+.header .menu-icon{
+    color: #f4f5fb;
+    font-size: 18px;
+    line-height: 20px;
+    width: 50px;
+    text-align: center;
+    cursor: pointer;
+}
+.header .menu-icon{
+    display: none;
+}
+.header #show-search:checked ~ .search-icon i::before{
+    content: "\f00d";
+}
+.header .search-box{
+    position: absolute;
+    height: 100%;
+    max-width: calc(100% - 50px);
+    width: 100%;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s ease;
+}
+.header #show-search:checked ~ .search-box{
+    opacity: 1;
+    pointer-events: auto;
+}
+.search-box input{
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    font-size: 17px;
+    color: aliceblue;
+
+    padding: 0 100px 0 15px;
+}
+.search-box input::placeholder{
+    color: black;
+}
+.search-box .go-icon{
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    line-height: 60px;
+    width: 70px;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: black;
+    font-size: 20px;
+    cursor: pointer;
+}
+.header input[type="checkbox"]{
+    display: none;
+}
+
+/* Responsive */
+@media screen and (max-width:1250px){
+    .header nav{
+        max-width: 100%;
+ padding: 0px 20px;
+    }
+    nav .content .links{
+
+    }
+    .content .links a{
+        padding: 8px 13px;
+    }
+    .header .search-box{
+        max-width: calc(100% - 100px);
+    }
+    .header .search-box input{
+        padding: 0px 100px 0px 15px;
+    }
+}
+@media screen and (max-width:900px){
+    .header .menu-icon{
+        display: block;
+    }
+    .header #show-menu:checked ~ .menu-icon i::before{
+        content: "\f00d";
+    }
+    nav .content .links{
+        display: block;
+        position: fixed;
+        background: white;
+        height: 100%;
+        width: 100%;
+        top: 70px;
+        left: -100%;
+        margin-left: 0;
+        max-width: 350px;
+        overflow: auto;
+        padding-bottom: 100px;
+        transition: all 0.3s ease;
+    }
+    nav #show-menu:checked ~ .content .links{
+        left: 0%;
+    }
+    .content .links li{
+        margin: 15px 20px;
+    }
+    .content .links li a,
+    .content .links li label{
+        line-height: 40px;
+        font-size: 20px;
+        display: block;
+        padding: 8px 18px;
+        cursor: pointer;
+    }
+    .content .links li a.desktop-link{
+        display: none;
+    }
+}
+/* Responsive */
+
+/* Header End */
+
+
+/* Home Section Start */
+.carousel-item {
+  height: 600px;
+  min-height: 350px;
+  background: no-repeat center center scroll;
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+    z-index: -2;
+}
+/* Home Section End */
+
+
+/* Services Section Start */
+.service-grid {
+  background: #fcfcfc;
+}
+ .service-title h4 {
+  position: relative;
+  display: inline-block;
+}
+.service-icon {
+  position: relative;
+}
+.service-title p {
+  padding: 0 190px;
+  margin-bottom: 10px;
+}
+.about-info-text h2 {
+  margin-bottom: 23px;
+  text-transform: capitalize;
+  font-weight: 700;
+  line-height: .9;
+}
+.about-info-text p {
+  padding: 0 100px;
+  font-size: 18px;
+  margin-bottom: 26px;
+    position: relative;
+}
+.about-content p {
+  margin-bottom: 0;
+}
+.about-info-text a {
+  margin-bottom: 20px;
+    position: relative;
+}
+.service-icon i {
+  font-size: 40px;
+  color: #e8bc00;
+  margin-bottom: 20px;
+  display: inline-block;
+}
+.service-wrap {
+  border: 1px solid #e6e6e6;
+  padding:40px 30px;
+    position: relative;
+}
+
+.service-wrap p{
+    position: relative;
+}
+
+.service-wrap:hover {
+  background: url('{% static "Images/tr1.jpg" %}');
+  background-size: cover;
+  background-position: center center;
+  background-attachment: local;
+  transition: all .5s;
+}
+
+.service-wrap:hover:before {
+  background: rgba(0, 0, 0, 0.2901960784313726);
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  left: 0px;
+  content: "";
+  top: 0;
+  opacity: 1;
+}
+
+.service-wrap:hover h4,.service-wrap:hover p{
+  color: #fff;
+}
+.service-wrap h4 {
+  font-weight: 600;
+  color: #1e2331;
+  margin-bottom: 17px;
+  font-size: 18px;
+  text-transform: capitalize;
+    position: relative;
+}
+.service-wrap a {
+  font-size: 14px;
+  font-weight: 600;
+    position: relative;
+
+
+}
+/* Services Section End */
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&display=swap");
+
+
+
+.body-slider {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+@-webkit-keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+h1 {
+  margin: 0;
+  font-weight: bold;
+  font-size: 24px;
+  line-height: 32px;
+  color: #5cdb95;
+  transform: translateY(20px);
+  transition: all 0.4s ease;
+  transition-delay: 0.2s;
+  overflow: hidden;
+  max-width: 100%;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media screen and (max-width: 520px) {
+  h1 {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+
+p {
+  font-size: 16px;
+  line-height: 24px;
+  color: #dbdbdb;
+  transform: translateY(20px);
+  transition: all 0.4s ease;
+  transition-delay: 0.3s;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@media screen and (max-width: 520px) {
+  p {
+    font-size: 14px;
+    line-height: 20px;
+  }
+}
+
+.swiper-wrapper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  z-index: 1;
+  position: relative;
+
+}
+
+.swiper-container {
+  background: linear-gradient(270deg, #f7f9ff 0%, #f2f6ff 100%);
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  width: 100%;
+  position: relative;
+  max-width: 800px;
+  height: 100%;
+  max-height: 420px;
+  border-radius: 10px;
+  font-family: "Montserrat", sans-serif;
+  margin: 0;
+  width: 100%;
+  height: 100vh;
+  /*background-image: linear-gradient(45deg, #ffa600 14.7%, #ff6361 73%);
+  background-size: 200% 200%; */
+  background-color: #000000;
+  -webkit-animation: gradient 15s ease infinite;
+  animation: gradient 15s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 32px;
+    margin-top: 30px;
+}
+
+.slider-image-wrapper {
+  height: 200px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.slider-item {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  opacity: 0;
+  background: linear-gradient(290deg, #000000 20%, #575757 100%);
+  cursor: -webkit-grab;
+  cursor: grab;
+}
+
+.slider-item-content {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition: 0.4s;
+    background: white;
+}
+
+.slider-item-content>* {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.swiper-slide-active .slider-item-content>* {
+  transform: translateY(0px);
+  opacity: 1;
+}
+
+.slider-image {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+  object-fit: cover;
+  transition: 0.2s;
+}
+
+.swiper-pagination {
+  position: absolute;
+  left: 50%;
+  bottom: 8px;
+  transform: translatex(-50%);
+  z-index: 1;
+  width: auto !important;
+}
+
+.swiper-pagination-bullet {
+  border-radius: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  line-height: 30px;
+  font-size: 12px;
+  opacity: 1;
+  background: #5cdb95;
+  display: inline-block;
+  margin-right: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.swiper-pagination-bullet-active {
+  background: #5cdb95;
+  width: 20px;
+  border-radius: 10px;
+}
+
+.slider-buttons {
+  position: absolute;
+  display: flex;
+  top: 96%;
+  justify-content: flex-end;
+  width: 100%;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  outline: none;
+  color: #5cdb95;
+  position: relative;
+  margin-left: 4px;
+}
+
+.swiper-button-next:before,
+.swiper-button-prev:before {
+  content: "";
+  position: absolute;
+  background-color: #5cdb95;
+  height: 1px;
+  width: 0;
+  left: 0;
+  bottom: -1px;
+  transition: 0.2s;
+}
+
+.swiper-button-next:hover:before,
+.swiper-button-prev:hover:before {
+  width: 100%;
+}
+
+
+@media screen and (max-width: 520px) {
+
+  .swiper-button-next:hover:before,
+  .swiper-button-prev:hover:before {
+    display: none;
+  }
+}
+
+
+/* About Section Start */
+.about{
+    padding: 40px 8% 10px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    gap: 1.5rem;
+
+}
+.about-img img{
+    max-width: 530px;
+    height: auto;
+    width: 100%;
+    border-radius: 10px;
+}
+.about-info h3{
+    color: black;
+    font-size: 20px;
+    line-height: 1;
+}
+.about-info h6{
+    margin-bottom: 10px;
+    font-size: 45px;
+    color: black;
+}
+.about-info p{
+   color: aquamarine;
+    letter-spacing: 1px;
+    margin-bottom: 4rem;
+    margin-top: 10px;
+}
+.about-btn{
+    width: 150px;
+    height: 36px;
+    font-weight: bold;
+    background: #f4f5fb;
+    color: black;
+    border-radius: 5px;
+    border: none;
+    transition: 0.5s;
+    cursor: pointer;
+}
+.about-btn:hover{
+    width: 165px;
+}
+@media (max-width:920px){
+    .about{
+        grid-template-columns: 1fr;
+    }
+    .about-img{
+        text-align: center;
+        order: 2;
+    }
+    .about-img img{
+        width: 100%;
+        height: auto;
+        max-width: 100%;
+    }
+}
+/* About Section End */
+
+
+
+
+
+/* Gallary Section Start */
+.gallary{
+    padding: 30px 10% 70px;
+}
+.gallary .heading h3{
+    font-size: 25px;
+    letter-spacing: 1px;
+    color: black;
+   font-weight: 700;
+    text-align: center;
+}
+.gallary-card{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, auto));
+    align-items: center;
+    gap: 0.90rem;
+    margin-top: 30px;
+}
+.gallary-card .row img{
+    width: 200px;
+    padding: 10px;
+    display: block;
+    border-radius: 15px;
+    height: 230px;
+    transition: 0.5s;
+    cursor: pointer;
+}
+@media screen and (max-width: 375px) {
+  .gallary-card .row img {
+    width: 330px;
+  }
+}
+.gallary-card .row img:hover{
+    transform: translateY(-10px);
+}
+@media (max-width:920px){
+    .gallary-card{
+        grid-template-columns: 1fr;
+    }
+}
+/* Gallary Section End */
+
+/*-----------------------------------*\
+ * #GALLERY
+\*-----------------------------------*/
+
+.gallery { padding-block: var(--section-padding); }
+
+.gallery-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.gallery-image {
+  width: 100%;
+  height: 100%;
+  border-radius: var(--radius-15);
+  overflow: hidden;
+}
+
+.gallery-item:nth-child(3) { grid-area: 1 / 2 / 3 / 3; }
+
+.gallery-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+    border-radius: 50%;
+}
+
+
+
+
+/* Packages Section Start */
+.packages{
+    padding: 20px 8% 30px;
+
+}
+.packages .main-txt{
+    text-align: center;
+}
+.packages .main-txt h3{
+    font-size: 36px;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: black;
+    text-shadow: 0px 1px 1px black;
+}
+.packages .card-content{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, auto));
+    align-items: center;
+    gap: 0.90rem;
+    margin-top: 30px;
+}
+.packages .card-content .row{
+    background: #f4f5fb;
+    position: relative;
+    overflow: hidden;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.packages .row img{
+    width: 100%;
+    border-radius: 15px;
+    padding: 10px;
+    display: block;
+}
+.packages .card-body{
+    padding: 10px;
+}
+.packages .card-body h3{
+    margin-top: 0px;
+    font-size: 30px;
+    font-weight: 550;
+    color: black;
+    text-shadow: 0px 1px 1px black;
+}
+.packages .card-body p{
+    font-weight: 500;
+    margin-top: px;
+    letter-spacing: 1px;
+
+}
+.rating i{
+    color: orange;
+    margin-top: 5px;
+}
+.packages .card-body h5{
+    margin-top: 10px;
+    font-size: 18px;
+}
+.packages .card-body button{
+    width: 130px;
+    height: 30px;
+    margin-top: 10px;
+    font-weight: 600;
+    background: transparent;
+    color: #1c0a51;
+    border-radius: 5px;
+    border-radius: 5px;
+    border: 2px solid #1c0a51;
+    transition: 0.5s ease;
+    cursor: pointer;
+}
+.packages .card-body button:hover{
+    background: #1c0a51;
+    color: #f4f5fb;
+}
+@media (max-width:920px){
+    .packages .card-content{
+        grid-template-columns: 1fr;
+    }
+}
+    /* Coding With Nick */
+
+/* GEneral stuff */
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+}
+
+
+a{
+    color: #333333;
+    font-weight: 400;
+    outline: none;
+    text-decoration: none;
+    transition: 0.5s;
+}
+a:hover,
+a:focus{
+    outline: none;
+    text-decoration: none;
+}
+p{
+    padding: 0;
+    margin: 0 0 15px 0;
+    color: #454545;
+    font-weight: 300;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+    padding: 0;
+    margin: 0 0 15px 0;
+    color: #333333;
+    font-weight: 700;
+}
+img{
+    width: 100%;
+    height: auto;
+}
+.container{
+    width: 100%;
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-right: auto;
+    margin-left: auto;
+}
+.section-title{
+    flex: 0 0 100%;
+    max-width: 100%;
+    margin-bottom: 80px;
+    margin-top: 40px;
+    text-align: center;
+}
+.section-title h1{
+    display: inline-block;
+    font-size: 35px;
+    text-transform: uppercase;
+    font-weight: 700;
+    color: #000000;
+    margin: 0 0 5px;
+    position: relative;
+}
+.section-title h1::before{
+    content: '';
+    left: 0;
+    position: absolute;
+    height: 3px;
+    right: 32%;
+    background-color: #50c5fc;
+    bottom: -5px;
+
+}
+.container .section-title h1::before{
+    left: 30%;
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+    margin-right: -15px;
+    margin-left: -15px;
+}
+.column{
+    position: relative;
+    width: 100%;
+    padding-right: 15px;
+    padding-left: 15px;
+    flex: 0 0 100%;
+    max-width: 100%;
+}
+.team{
+    margin-bottom:30px ;
+}
+.team .team-img{
+    position: relative;
+    font-size: 0;
+    text-align: center;
+}
+.team .team-img img{
+    width: 160px;
+    height: auto;
+    border-radius: 100%;
+    border: 20px solid #f3f4fa;
+}
+
+.team .team-content{
+    padding: 80px 20px 20px 20px;
+    margin-top: -80px;
+    text-align: center;
+    background: #f3f4fa;
+    border-radius: 10px;
+}
+.team .team-content h2{
+font-size: 25px;
+font-weight: 400;
+letter-spacing: 2px;
+}
+.team .team-content h3{
+    font-size: 16px;
+    font-weight: 300;
+}
+.team .team-content h4{
+    font-size: 16px;
+font-weight: 300;
+letter-spacing: 1px;
+font-style: italic;
+margin-bottom: 0;
+}
+.team .team-content p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 22px;
+}
+.team .team-social{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    padding: 35px;
+    top: 0;
+    left:0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, .6);
+    transition: all .3s;
+    font-size: 0;
+    z-index: 1;
+    opacity: 0;
+}
+.team:hover .team-social{
+    opacity: 1;
+}
+.team .team-social a{
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    margin-right:5px ;
+    padding: 11px 0 10px 0;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 16px;
+    text-align: center;
+    color: #ffffff;
+    border-radius: 10px;
+    transition: all .3s;
+    margin-top: 50px;
+}
+.team .team-social a.social-tw{
+    background: #00acee;
+}
+.team .team-social a.social-fb{
+    background: #3b5998;
+}
+.team .team-social a.social-li{
+    background: #0e76a8;
+}
+.team .team-social a.social-in{
+    background: #3f729b;
+}
+.team .team-social a.social-yt{
+    background: #c4302b;
+}
+.team .team-social a:last-child{
+    margin-right: 0;
+}
+.team:hover .team-social a{
+    margin-top: 0;
+}
+.team .team-social a:hover{
+    background: #222222;
+}
+
+
+/* Mobile Responsive */
+
+@media (min-width: 576px){
+    .container{
+        max-width: 540px;
+    }
+    .column{
+        max-width: 50%;
+    }
+}
+@media (min-width: 768px){
+    .container{
+        max-width: 720px;
+    }
+    .column{
+        max-width: 33.333333%;
+    }
+}
+@media (min-width: 992px){
+    .container{
+        max-width: 960px;
+    }
+    .column{
+        max-width: 25%;
+    }
+}
+@media (min-width: 1200px){
+    .container{
+        max-width: 1140px;
+    }
+
+}
+/* Packages Section End */
+
+.offers {
+    width: 70%;
+    height: auto;
+    margin: auto;
+    margin-top: 50px;
+    transition: .5s linear;
+}
+
+.offers h1 {
+    font-weight: 600;
+    text-align: center;
+    margin: 0;
+}
+
+.offers p {
+    font-weight: 500;
+    text-align: center;
+    margin: 0;
+}
+
+.offers .cards {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.offers .cards .card {
+    position: relative;
+    width: 200px;
+    height: 350px;
+    margin: 3px;
+    border: none;
+}
+
+.offers .cards .card h3 {
+    width: 140px;
+    padding: 6px 0px;
+    background: rgb(165, 243, 165);
+    border-radius: 20px;
+    font-size: 12px;
+    display: grid;
+    place-items: center;
+    margin: auto;
+}
+
+.offers .cards .card .img_text {
+    position: relative;
+    width: 100%;
+    height: 250px;
+    margin-top: 5px;
+}
+
+.offers .cards .card .img_text img {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px 10px 0px 0px;
+}
+
+.offers .cards .card .img_text h4 {
+    position: absolute;
+    font-size: 9px;
+    padding: 10px 15px;
+    margin: 0;
+    bottom: 0;
+    color: white;
+    z-index: 2;
+}
+
+.offers .cards .card .img_text h4::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    background: rgb(255, 255, 255, .1);
+    backdrop-filter: blur(5px);
+    z-index: -1;
+    bottom: 0;
+    left: 0;
+}
+
+.offers .cards .card .cont_bx {
+    width: 99%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid rgb(214, 214, 214);
+    padding: 5px 0px;
+    border-radius: 0px 0px 5px 5px;
+}
+
+.offers .cards .card .cont_bx .price,
+.days {
+    margin: 0px 8px;
+}
+
+.offers .cards .card .cont_bx .price .heart_chat {
+    display: flex;
+    align-items: center;
+}
+
+.offers .cards .card .cont_bx .price .heart_chat i:nth-child(1) {
+    color: red;
+    font-size: 13px;
+    margin-right: 10px;
+}
+
+.offers .cards .card .cont_bx .price .heart_chat i span {
+    color: #000;
+    font-size: 12px;
+    margin-left: 3px;
+    font-style: normal;
+}
+
+.offers .cards .card .cont_bx .price .heart_chat i:nth-child(2) {
+    color: rgb(112, 196, 229);
+    font-size: 13px;
+    margin-right: 10px;
+}
+
+.offers .cards .card .cont_bx .price .info_price {
+    display: flex;
+    align-items: center;
+    margin-top: 3px;
+}
+
+.offers .cards .card .cont_bx .price .info_price a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 700;
+    font-size: 11px;
+    transition: .3s linear;
+    margin-right: 13px;
+}
+
+.offers .cards .card .cont_bx .price .info_price a:hover {
+    color: gray;
+}
+
+.offers .cards .card .cont_bx .price .info_price h4 {
+    margin: 0;
+    font-size: 13px;
+}
+
+.offers .cards .card .cont_bx .days {
+    color: white;
+    background: black;
+    font-size: 8px;
+    border-radius: 50%;
+    padding: 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: .3s linear;
+}
+
+.offers .cards .card .cont_bx .days:hover {
+    transform: rotate(360deg);
+}
+
+.destination {
+    width: 45%;
+    height: auto;
+    /* border: 1px solid black; */
+    margin: auto;
+    margin-top: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.destination .des_bx,
+.img_bx {
+    position: relative;
+    width: 50%;
+    height: auto;
+    /* border: 1px solid black; */
+}
+
+.destination .des_bx h4 {
+    margin: 0;
+    font-size: 20px;
+    color: black;
+    line-height: 10px;
+    letter-spacing: 1px;
+}
+
+.destination .des_bx p {
+    font-size: 12px;
+}
+
+.destination .des_bx li {
+    list-style: none;
+    padding: 0px 0px 8px 0px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.destination .des_bx h6 {
+    width: 250px;
+    font-size: 12px;
+    font-weight: 500;
+    margin: 20px 0px;
+}
+
+.destination .des_bx button {
+    font-size: 12px;
+    padding: 8px 15px;
+    border-radius: 20px;
+    background: black;
+    color: white;
+    cursor: pointer;
+    /* border: 2px solid black; */
+    transition: .3s linear;
+}
+
+.destination .des_bx button:hover {
+    background: gray;
+    border: 2px solid gray;
+}
+
+.destination .img_bx img {
+    width: 100%;
+    height: 420px;
+    border-radius: 5px;
+}
+
+.destination .img_bx .msg {
+    position: absolute;
+    top: 50%;
+    left: -10%;
+    width: 180px;
+    height: 50px;
+    background: white;
+    box-shadow: 0px 5px 20px gray;
+    display: flex;
+    align-items: center;
+    padding: 0px 10px;
+    border-radius: 5px;
+}
+
+.destination .img_bx .msg:nth-child(2) {
+    top: 10%;
+    left: 55%;
+}
+
+.destination .img_bx .msg img {
+    width: 30px;
+    height: 55%;
+}
+
+.destination .img_bx .msg .cont {
+    margin-left: 15px;
+}
+
+.destination .img_bx .msg .cont h4 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.destination .img_bx .msg .cont .bi:nth-child(1) {
+    color: red;
+    margin-right: 5px;
+    font-size: 13px;
+}
+
+.destination .img_bx .msg .cont .bi span {
+    font-style: normal;
+    margin-left: 3px;
+    font-size: 12px;
+    color: gray;
+}
+
+.destination .img_bx .msg .cont .bi:nth-child(2) {
+    color: rgb(112, 196, 229);
+    margin-right: 5px;
+    font-size: 10px;
+}
+@media screen and (max-width: 950px){
+    .destination{
+        width: 75%;
+    }
+}
+    @media screen and (max-width: 650px){
+    header .trip_bx .search_bx .card {
+        width: 140px;
+    }
+    header .trip_bx .search_bx input[type="button"] {
+        position: absolute;
+        right: 10px;
+        bottom: -43px;
+        font-size: 13px;
+    }
+    .offers{
+        width: 85%;
+        margin-top: 40px;
+    }
+    .destination{
+        width: 100%;
+        flex-direction: column-reverse;
+    }
+    .destination  .des_bx, .img_bx{
+        position: relative;
+        width: 55%;
+        height: auto;
+    }
+    .destination  .des_bx{
+        margin-top: 30px;
+    }
+}
+    @media screen and (max-width: 650px){
+    .destination{
+        width: 100%;
+        flex-direction: column-reverse;
+    }
+    .destination  .des_bx, .img_bx{
+        position: relative;
+        width: 55%;
+        height: auto;
+    }
+    .destination  .des_bx{
+        margin-top: 30px;
+    }
+}
+@media screen and (max-width: 541px){
+    .destination  .des_bx, .img_bx{
+        width: 80%;
+    }
+}
+    @media screen and (max-width: 411px){
+    .destination .img_bx .msg:nth-child(2){
+        left: 50%;
+    }
+
+}
+
+/* Book Section Start */
+.book{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    gap: 1rem;
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 10px 10% 10px;
+    margin-top: 30px;
+
+}
+.book-img img{
+    width: 100%;
+    display: block;
+    margin-top: 45px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+.book-form form{
+    position: relative;
+}
+.book-form h5{
+    margin-bottom: 10px;
+    font-size: 35px;
+    color: black;
+}
+.book-form form input,
+form textarea{
+    width: 100%;
+    padding: 15px;
+    background: #f4f5fb;
+    color: black;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 5px -6px black;
+    margin-bottom: 10px;
+}
+.book-form textarea{
+    resize: none;
+    height: 200px;
+}
+.book-form .submit{
+    display: inline-block;
+    font-size: 16px;
+    font-weight: 600;
+    background: #f4f5fb;
+    color: black;
+    width: 160px;
+    transition: 0.5s ease;
+    cursor: pointer;
+}
+.book-form .submit:hover{
+    width: 175px;
+}
+@media (max-width:920px){
+    .book{
+        grid-template-columns: 1fr;
+        max-width: 100%;
+    }
+}
+/* Book Section End */
+
+
+
+
+
+/* Review Section Start */
+.reviews{
+    padding: 20px 10% 20px;
+
+
+}
+.reviews .main-txt h3{
+    font-size: 36px;
+    font-weight: 600;
+    color: black;
+}
+.reviews .card-content{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, auto));
+    align-items: center;
+    gap: 0.90rem;
+    margin-top: 30px;
+}
+.reviews .row{
+    width: 100%;
+    height: 200px;
+    border-radius: 15px;
+    background: pink;
+    display: block;
+
+    cursor: pointer;
+}
+.reviews h5{
+    padding: 20px ;
+    padding-bottom: 0px;
+    font-size: 17px;
+    text-shadow: 0px 1px 1px black;
+}
+.reviews h5 img{
+    width: 50px;
+    border-radius: 50%;
+}
+.reviews p{
+    padding-left: 25px;
+    line-height: 16px;
+    color: black;
+}
+.reviews .rating{
+    color: orange;
+    margin-left: 25px;
+}
+@media (max-width:920px){
+    .reviews .card-content{
+        grid-template-columns: 1fr;
+    }
+}
+/* Review Section End */
+
+
+
+    /* CSS reset */
+*,
+*::after,
+*::before {
+  box-sizing: inherit;
+  margin: 0;
+  padding: 0;
+}
+
+html { font-size: 62.5%; }
+
+
+
+/* Typography =======================*/
+
+/* Headings */
+
+/* Main heading for card's front cover */
+.card-front__heading {
+  font-size: 1.5rem;
+  margin-top: .25rem;
+}
+
+/* Main heading for inside page */
+.inside-page__heading {
+  padding-bottom: 1rem;
+  width: 100%;
+}
+
+/* Mixed */
+
+/* For both inside page's main heading and 'view me' text on card front cover */
+.inside-page__heading,
+.card-front__text-view {
+  font-size: 1.3rem;
+  font-weight: 800;
+  margin-top: .2rem;
+}
+
+.inside-page__heading--city,
+.card-front__text-view--city { color: #ff62b2; }
+
+.inside-page__heading--ski,
+.card-front__text-view--ski { color: #2aaac1; }
+
+.inside-page__heading--beach,
+.card-front__text-view--beach { color: #fa7f67; }
+
+.inside-page__heading--camping,
+.card-front__text-view--camping { color: #00b97c; }
+
+/* Front cover */
+
+.card-front__tp { color: #fafbfa; }
+
+/* For pricing text on card front cover */
+.card-front__text-price {
+  font-size: 1.2rem;
+  margin-top: -.2rem;
+}
+
+/* Back cover */
+
+/* For inside page's body text */
+.inside-page__text {
+  color: #333;
+}
+
+/* Icons ===========================================*/
+
+.card-front__icon {
+  fill: #fafbfa;
+  font-size: 3vw;
+  height: 3.25rem;
+  margin-top: -.5rem;
+  width: 3.25rem;
+}
+
+/* Buttons =================================================*/
+
+.inside-page__btn {
+  background-color: transparent;
+  border: 3px solid;
+  border-radius: .5rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-top: 2rem;
+  overflow: hidden;
+  padding: .7rem .75rem;
+  position: relative;
+  text-decoration: none;
+  transition: all .3s ease;
+  width: 90%;
+  z-index: 10;
+}
+
+.inside-page__btn::before {
+  content: "";
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  transform: scaleY(0);
+  transition: all .3s ease;
+  width: 100%;
+  z-index: -1;
+}
+
+.inside-page__btn--city {
+  border-color: #ff40a1;
+  color: #ff40a1;
+}
+
+.inside-page__btn--city::before {
+  background-color: #ff40a1;
+}
+
+.inside-page__btn--ski {
+  border-color: #279eb2;
+  color: #279eb2;
+}
+
+.inside-page__btn--ski::before {
+  background-color: #279eb2;
+}
+
+.inside-page__btn--beach {
+  border-color: #fa7f67;
+  color: #fa7f67;
+}
+
+.inside-page__btn--beach::before {
+  background-color: #fa7f67;
+}
+
+.inside-page__btn--camping {
+  border-color: #00b97d;
+  color: #00b97d;
+}
+
+.inside-page__btn--camping::before {
+  background-color: #00b97d;
+}
+
+.inside-page__btn:hover {
+  color: #fafbfa;
+}
+
+.inside-page__btn:hover::before {
+  transform: scaleY(1);
+}
+
+/* Layout Structure=========================================*/
+
+.main {
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 50vh;
+  width: 100%;
+}
+
+/* Container to hold all cards in one place */
+.card-area {
+  align-items: center;
+  display: flex;
+  flex-wrap: nowrap;
+  height: 100%;
+  justify-content: space-evenly;
+  padding: 1rem;
+}
+@media screen and (max-width: 375px) {
+  .card-area {
+    display: grid;
+  }
+    .main{
+        height: 150vh;
+    }
+}
+/* Card ============================================*/
+
+/* Area to hold an individual card */
+.card-section {
+  align-items: center;
+  display: flex;
+
+  justify-content: center;
+  width: 100%;
+}
+
+/* A container to hold the flip card and the inside page */
+.card {
+  background-color: rgba(0,0,0, .05);
+  box-shadow: -.1rem 1.7rem 6.6rem -3.2rem rgba(0,0,0,0.5);
+  height: 15rem;
+  position: relative;
+  transition: all 1s ease;
+  width: 15rem;
+}
+
+/* Flip card - covering both the front and inside front page */
+
+/* An outer container to hold the flip card. This excludes the inside page */
+.flip-card {
+  height: 15rem;
+  perspective: 100rem;
+  position: absolute;
+  right: 0;
+  transition: all 1s ease;
+  visibility: hidden;
+  width: 15rem;
+  z-index: 100;
+}
+
+/* The outer container's visibility is set to hidden. This is to make everything within the container NOT set to hidden  */
+/* This is done so content in the inside page can be selected */
+.flip-card > * {
+  visibility: visible;
+}
+
+/* An inner container to hold the flip card. This excludes the inside page */
+.flip-card__container {
+  height: 100%;
+  position: absolute;
+  right: 0;
+  transform-origin: left;
+  transform-style: preserve-3d;
+  transition: all 1s ease;
+  width: 100%;
+}
+
+.card-front,
+.card-back {
+  backface-visibility: hidden;
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+/* Styling for the front side of the flip card */
+
+/* container for the front side */
+.card-front {
+  background-color: #fafbfa;
+  height: 17rem;
+  width: 15rem;
+}
+
+/* Front side's top section */
+.card-front__tp {
+  align-items: center;
+  clip-path: polygon(0 0, 100% 0, 100% 90%, 57% 90%, 50% 100%, 43% 90%, 0 90%);
+  display: flex;
+  flex-direction: column;
+  height: 12rem;
+  justify-content: center;
+  padding: .75rem;
+}
+
+.card-front__tp--city {
+  background: linear-gradient(
+    to bottom,
+    #ff73b9,
+    #ff40a1
+  );
+}
+
+.card-front__tp--ski {
+  background: linear-gradient(
+    to bottom,
+    #47c2d7,
+    #279eb2
+  );
+}
+
+.card-front__tp--beach {
+  background: linear-gradient(
+    to bottom,
+    #fb9b88,
+    #f86647
+  );
+}
+
+.card-front__tp--camping {
+  background: linear-gradient(
+    to bottom,
+    #00db93,
+    #00b97d
+  );
+}
+
+/* Front card's bottom section */
+.card-front__bt {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+
+/* Styling for the back side of the flip card */
+
+.card-back {
+  background-color: #fafbfa;
+  transform: rotateY(180deg);
+}
+
+/* Specifically targeting the <video> element */
+.video__container {
+  clip-path: polygon(0% 0%, 100% 0%, 90% 50%, 100% 100%, 0% 100%);
+  height: auto;
+  min-height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* Inside page */
+
+.inside-page {
+  background-color: #fafbfa;
+  box-shadow: inset 20rem 0px 5rem -2.5rem rgba(0,0,0,0.25);
+  height: 100%;
+  padding: 1rem;
+  position: absolute;
+  right: 0;
+  transition: all 1s ease;
+  width: 15rem;
+  z-index: 1;
+}
+
+.inside-page__container {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  text-align: center;
+  width: 100%;
+}
+
+/* Functionality ====================================*/
+
+/* This is to keep the card centered (within its container) when opened */
+.card:hover {
+  box-shadow:
+  -.1rem 1.7rem 6.6rem -3.2rem rgba(0,0,0,0.75);
+  width: 30rem;
+}
+
+/* When the card is hovered, the flip card container will rotate */
+.card:hover .flip-card__container {
+  transform: rotateY(-180deg);
+}
+
+/* When the card is hovered, the shadow on the inside page will shrink to the left */
+.card:hover .inside-page {
+  box-shadow: inset 1rem 0px 5rem -2.5rem rgba(0,0,0,0.1);
+}
+
+
+
+
+
+
+
+
+
+/* Contact Section Start */
+.contact{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    gap: 2.5rem;
+    padding: 100px 8% 100px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.contact-text{
+    margin-bottom: 10px;
+}
+.contact-text h2{
+    color: black;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+.contact-text h2 span{
+    text-shadow: 0px 1px 1px blanchedalmond;
+}
+.contact-text p{
+    font-weight: bold;
+
+    font-size: 20px;
+}
+.list{
+    margin-top: 36px;
+}
+.list li{
+    margin-bottom: 12px;
+}
+.list li a{
+    display: block;
+    color: black;
+    font-weight: bold;
+    margin-top: 20px;
+    font-size: 30px;
+    transition: 0.5s ease;
+}
+.contact-form form{
+    position: relative;
+}
+.contact-form form input,
+form textarea{
+    width: 100%;
+    padding: 10px;
+    background: #f4f5fb;
+    color: black;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+.contact-form textarea{
+    resize: none;
+    height: 160px;
+}
+.contact-form .submit{
+    display: inline-block;
+    font-size: 15px;
+    background: #f4f5fb;
+    color: black;
+    width: 160px;
+    transition: 0.5s ease;
+    cursor: pointer;
+}
+.contact-form .submit:hover{
+    width: 175px;
+}
+@media (max-width:920px){
+    .contact{
+        grid-template-columns: 1fr;
+        max-width: 100%;
+    }
+}
+/* Contact Section End */
+
+.cLsqQK {
+    display: inline-flex;
+    border-radius: 0px;
+    flex-direction: column;
+    max-width: 100%;
+    overflow: hidden;
+    width: 100%;
+    text-align: center;
+    content-align: center;
+    position: relative;
+    background-color: rgb(255, 255, 255);
+    color: rgb(17, 17, 17);
+}
+
+
+
+/* Footer Start */
+#footer{
+    width: 100%;
+    padding: 50px 8% 50px;
+    background-color: black;
+    box-shadow: 10px 10px 10px 10px #f4f5fb;
+}
+.footer-content{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, auto));
+    align-items: center;
+    gap: 0.90rem;
+}
+#footer #row1{
+    position: relative;
+    overflow: hidden;
+}
+#footer #row1 #footer-logo{
+    font-size: 30px;
+    color: #f4f5fb;
+}
+#footer #row1 p{
+    color: #f4f5fb;
+    margin-top: 10px;
+}
+.socail-links{
+    margin-top: 15px;
+}
+.socail-links i{
+    color: #1c0a51;
+    background: #f4f5fb;
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#row2 h3{
+    font-size: 18px;
+    color: #f4f5fb;
+}
+#row2 ul{
+    margin-top: 15px;
+    padding: 0px;
+}
+#row2 ul li{
+    margin-top: 8px;
+}
+#row2 ul li a{
+    color: #f4f5fb;
+    transition: 0.5s ease;
+}
+#row2 li a:hover{
+    border-bottom: 1px solid #f4f5fb;
+}
+#row3 h3{
+    font-size: 18px;
+    color: #f4f5fb;
+
+}
+#row3 ul{
+    margin-top: 15px;
+}
+#row3 ul li{
+    margin-top: 8px;
+}
+#row3 ul li a{
+    color: #f4f5fb;
+    transition: 0.5s ease;
+}
+#row3 li a:hover{
+    border-bottom: 1px solid #f4f5fb;
+}
+#row4 h3{
+    font-size: 18px;
+    color: #f4f5fb;
+
+}
+#row4 img{
+    width: 180px;
+    cursor: pointer;
+}
+
+
+
+.our-services {
+  margin-top:  50px;
+}
+.flip-container {
+  -webkit-perspective: 1000;
+  margin: 0 auto 60px auto;
+  width: 320px;
+  height: 200px;
+  border-radius: 15px;
+  cursor:pointer;
+}
+
+.flip-container:hover .flipper {
+  -webkit-transform: rotateY(180deg);
+  cursor:pointer;
+}
+.flip-container.hover .flipper {
+  -webkit-transform: rotateY(180deg);
+  cursor:pointer;
+}
+
+.front {
+  width: 320px;
+  height: 200px;
+  border-radius: 15px;
+  -webkit-backface-visibility: hidden;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+}
+
+.front h3 {
+  text-align: center;
+  font-size: 18px;
+  font-family: "Poppins", sans-serif;
+  color: white;
+}
+
+.front img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 10px;
+}
+
+.back {
+  width: 320px;
+  height: 200px;
+  border-radius: 15px;
+  -webkit-backface-visibility: hidden;
+  position: absolute;
+  top: 0;
+  left: 0;
+  -webkit-transform: rotateY(180deg);
+  text-align: center;
+  font-size: 18px;
+  font-family: "Poppins", sans-serif;
+  color: white;
+}
+
+.back h3 {
+  margin-top: 20px;
+}
+
+.back p {
+  font-size: 14px;
+  font-family: "Poppins", sans-serif;
+  margin-right:15px;
+}
+
+.flipper {
+  -webkit-transition: 0.6s;
+  -webkit-transform-style: preserve-3d;
+  position: relative;
+}
+
+
+
+
+
+
+
+/* Footer End */
+</style>
+</head>
+<body>
+
+    <!-- Header Start -->
+
+    <div class="header">
+        <nav>
+
+            <input type="checkbox" id="show-search">
+            <input type="checkbox" id="show-menu">
+            <label for="show-menu" class="menu-icon"><i class="fas fa-bars"></i></label>
+
+            <div class="content">
+
+                <div class="logo">
+                    <div class="logo"><a href="index.html"><img src="{% static "./Images/logo.png" %}"alt=""></a></div>
+                </div>
+                <ul class="links">
+                    <li><a href="/"><i class="fa-solid fa-house"style="font-size: 18px"></i>Home</a></li>
+                    <li><a href="/contact" target="_blank"><i class="fa-solid fa-address-book"style="font-size: 18px"></i>Contact Us</a></li>
+                    <li><a href="/visapolicy" target="_blank"><i class="fa-brands fa-cc-visa"style="font-size: 18px"></i>Visa Policy</a></li>
+                    <li><a href="/road" target="_blank"><i class="fa-solid fa-road"style="font-size: 18px"></i>Road</a></li>
+                    <li><a href="/train" target="_blank"><i class="fa-solid fa-train" style="font-size: 18px"></i>Train</a></li>
+                     <li><a href="/flight" target="_blank"><i class="fa-solid fa-plane-departure"style="font-size: 18px"></i>Flight</a></li>
+                     <li><a href="/regoins" target="_blank"><i class="fa-solid fa-gopuram"style="font-size: 18px"></i>Religion</a></li>
+                     <li><a href="/foreign" target="_blank"><i class="fa-solid fa-flag-usa"style="font-size: 18px"></i>Foreign</a></li>
+                    <li><a href="/besttime" target="_blank"><i class="fa-solid fa-clock"style="font-size: 18px"></i>Best Time</a></li>
+                    <li><a href="/login" target="_blank"><i class="fa-solid fa-right-to-bracket"style="font-size: 18px"></i>Log In</a></li>
+                     <li><a href="/feedback" target="_blank"><i class="fa-solid fa-comment"style="font-size: 18px"></i>Review</a></li>
+                </ul>
+            </div>
+            <label for="show-search" class="search-icon"><i class="fas fa-search"></i></label>
+            <form action="#" class="search-box">
+                <input type="text" placeholder="Search" required>
+                <button type="submit" class="go-icon"><i class="fas fa-long-arrow-alt-right"></i></button>
+            </form>
+
+
+        </nav>
+    </div>
+
+    <!-- Header End -->
+
+    <!-- Home Section Start -->
+   <header>
+  <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+    <ol class="carousel-indicators">
+      <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+      <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+      <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+         <li data-target="#carouselExampleIndicators" data-slide-to="3"></li>
+         <li data-target="#carouselExampleIndicators" data-slide-to="4"></li>
+         <li data-target="#carouselExampleIndicators" data-slide-to="5"></li>
+    </ol>
+    <div class="carousel-inner" role="listbox">
+         <div class="carousel-item active" style=" background-image: url('{% static "Images/7.webp" %}');">
+        <div class="carousel-caption d-none d-md-block">
+          <h2 class="display-4" style="color: white;font-weight: 700">Outer Islands</h2>
+          <p class="lead" style="color: salmon;font-weight: 700">A tourism or travel website serves as an information hub for prospective travelers planning a getaway.</p>
+        </div>
+      </div>
+         <div class="carousel-item" style=" background-image: url('{% static "Images/6.webp" %}');">
+        <div class="carousel-caption d-none d-md-block">
+          <h2 class="display-4" style="color: white;font-weight: 700">Outer Islands</h2>
+          <p class="lead" style="color: salmon;font-weight: 700">A tourism or travel website serves as an information hub for prospective travelers planning a getaway.</p>
+        </div>
+      </div>
+      <!-- Slide One - Set the background image for this slide in the line below -->
+      <div class="carousel-item" style=" background-image: url('{% static "Images/5.webp" %}');">
+        <div class="carousel-caption d-none d-md-block">
+          <h2 class="display-4" style="color: white;font-weight: 700">Outer Islands</h2>
+          <p class="lead" style="color: salmon;font-weight: 700">A tourism or travel website serves as an information hub for prospective travelers planning a getaway.</p>
+        </div>
+      </div>
+      <!-- Slide Two - Set the background image for this slide in the line below -->
+      <div class="carousel-item" style=" background-image: url('{% static "Images/8.webp" %}');">
+        <div class="carousel-caption d-none d-md-block">
+          <h2 class="display-4"style="color: white;font-weight: 700">Yasawa Islands</h2>
+          <p class="lead"style="color: salmon;font-weight: 700">Today, people travel for a range of experiences—babymoons, staycations, voluntourism or bleisure—you name it.</p>
+        </div>
+      </div>
+      <!-- Slide Three - Set the background image for this slide in the line below -->
+      <div class="carousel-item" style="background-image: url('{% static "Images/9.webp" %}');">
+        <div class="carousel-caption d-none d-md-block">
+          <h2 class="display-4"style="color: white;font-weight: 700">Suncoast</h2>
+          <p class="lead"style="color: salmon;font-weight: 700">So, provide as much relevant information as possible to help users plan their trips.</p>
+        </div>
+      </div>
+         <div class="carousel-item" style=" background-image: url('{% static "Images/11.webp" %}');">
+        <div class="carousel-caption d-none d-md-block">
+          <h2 class="display-4" style="color: white;font-weight: 700">Outer Islands</h2>
+          <p class="lead" style="color: salmon;font-weight: 700">A tourism or travel website serves as an information hub for prospective travelers planning a getaway.</p>
+        </div>
+      </div>
+    </div>
+    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="sr-only">Previous</span>
+        </a>
+    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="sr-only">Next</span>
+        </a>
+  </div>
+</header>
+    <!-- Home Section End -->
+
+
+    <!-- Services Section Start -->
+    <section class="service-grid pb-5 pt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-12 text-center mb-4">
+                    <div class="service-title">
+                        <h1>Our Services</h1>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 text-center mb-3">
+                    <div class="service-wrap">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <h4>TOURS</h4>
+                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry...</p>
+                        <a href="#">Read More</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 text-center mb-3">
+                    <div class="service-wrap">
+                        <div class="service-icon">
+                           <i class="fa-solid fa-person-hiking"></i>
+                        </div>
+                        <h4>HIKKING</h4>
+                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry...</p>
+                        <a href="#">Read More</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 text-center mb-3">
+                    <div class="service-wrap">
+                        <div class="service-icon">
+                           <i class="fa-sharp fa-solid fa-earth-americas"></i>
+                        </div>
+                        <h4>TRAVEL</h4>
+                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry...</p>
+                        <a href="#">Read More</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 text-center mb-3">
+                    <div class="service-wrap">
+                        <div class="service-icon">
+                           <i class="fa-solid fa-hands-holding-child"></i>
+                        </div>
+                        <h4>SUPPORT</h4>
+                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry...</p>
+                        <a href="#">Read More</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 text-center mb-3">
+                    <div class="service-wrap">
+                        <div class="service-icon">
+                       <i class="fa-solid fa-plane-departure"></i>
+                        </div>
+                        <h4>FLIGHT RESEARCH</h4>
+                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry...</p>
+                        <a href="#">Read More</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 text-center mb-3">
+                    <div class="service-wrap">
+                        <div class="service-icon">
+                           <i class="fa-brands fa-cc-visa"></i>
+                        </div>
+                        <h4>VISA</h4>
+                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry...</p>
+                        <a href="#">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Services Section End -->
+<!-- partial:index.partial.html -->
+<div class="body-slider">
+    <div class="swiper-container">
+        <div class="swiper-wrapper">
+          <div class="slider-item swiper-slide">
+            <div class="slider-image-wrapper">
+              <img class="slider-image" src="https://images.unsplash.com/photo-1498307833015-e7b400441eb8?ixid=MXwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=2600&q=80" alt="SliderImg">
+              </div>
+            <div class="slider-item-content">
+              <h1>Postcards From Italy</h1>
+              <p>Italy, a European country with a long Mediterranean coastline, has left a powerful mark on Western culture and cuisine</p>
+            </div>
+          </div>
+          <div class="slider-item swiper-slide">
+            <div class="slider-image-wrapper">
+              <img class="slider-image" src="https://images.unsplash.com/photo-1491900177661-4e1cd2d7cce2?ixid=MXwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=2250&q=80" alt="SliderImg">
+              </div>
+            <div class="slider-item-content">
+              <h1>Bunker</h1>
+              <p>A bunker is a defensive military fortification designed to protect people and valued materials from falling bombs, artillery, or other attacks.</p>
+            </div>
+          </div>
+          <div class="slider-item swiper-slide">
+            <div class="slider-image-wrapper">
+              <img class="slider-image" src="https://images.unsplash.com/photo-1482192505345-5655af888cc4?ixlib=rb-1.2.1&ixid=MXwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&auto=format&fit=crop&w=2600&q=80" alt="SliderImg">
+              </div>
+            <div class="slider-item-content">
+              <h1>Small Mountain</h1>
+              <p>A small mountain is called a hill. Hills are one of the most commonly found landforms. Hills are higher than the surrounding area, but smaller than a mountain.</p>
+            </div>
+          </div>
+          <div class="slider-item swiper-slide">
+            <div class="slider-image-wrapper">
+              <img class="slider-image" src="https://images.unsplash.com/photo-1564604761388-83eafc96f668?ixid=MXwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=2250&q=801.2.1&auto=format&fit=crop&w=2167&q=80" alt="SliderImg">
+              </div>
+            <div class="slider-item-content">
+              <h1>Walking On a Dream</h1>
+              <p> He added: "It's also about when two people become one which is about me and Nick, when we were reunited but at the same time it's about so ...</p>
+            </div>
+          </div>
+        </div>
+        <div class="slider-buttons">
+            <button class="swiper-button-prev">Prev</button>
+            <button class="swiper-button-next">Next</button>
+        </div>
+
+        <div class="swiper-pagination"></div>
+      </div>
+</div>
+
+
+    <!-- About Section Start -->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="{% static "./Images/about-img.png" %}" alt="">
+        </div>
+        <div class="about-info">
+            <h6>About us</h6>
+            <h3>Explore your Travel</h3>
+            <p>Nurtured from the seed of a single idea ‘to empower the traveller with easy & instant travel bookings providing comprehensive choices’, MakeMyTrip is a pioneer in India’s online travel space. Founded by Deep Kalra in the year 2000, MakeMyTrip began its journey by serving the US-India travel market with best-value products & services, powered by robust technology and round-the-clock customer support.
+
+After successfully consolidating its position as a customer-first brand, known for its reliability and transparency, MakeMyTrip launched its India operations in 2005.I travel not to go anywhere, but to go. I travel for travel's sake the great affair is to move.</p>
+
+            <button class="about-btn">Read More...</button>
+        </div>
+    </section>
+    <!-- About Section End -->
+
+
+
+
+    <!-- Gallary Section Start -->
+    <section class="gallary" id="gallary">
+        <div class="heading">
+            <h3>OUR GALLARY <i class="fa-solid fa-arrow-down"></i></h3>
+        </div>
+
+        <div class="gallary-card">
+            <div class="row">
+                <img src="{% static "./Images/p1.jpg" %}" alt="">
+            </div>
+            <div class="row">
+                <img src="{% static "./Images/p2.png" %}" alt="">
+            </div>
+            <div class="row">
+                <img src="{% static "./Images/p3.png" %}" alt="">
+            </div>
+            <div class="row">
+                <img src="{% static "./Images/p4.png" %}" alt="">
+            </div>
+            <div class="row">
+                <img src="{% static "./Images/p5.png" %}"alt="">
+            </div>
+
+
+        </div>
+
+
+         <div class="gallary-card">
+            <div class="row">
+                <img src="{% static "./Images/bg_1.jpg" %}" style="height: 230px;width: 200px;" alt="">
+            </div>
+            <div class="row">
+                <img src="{% static "./Images/bg_2.jpg" %}" style="height: 230px;width: 200px;" alt="">
+            </div>
+            <div class="row">
+                <img src="{% static "./Images/bg_3.jpg" %}" style="height: 230px;width: 200px;" alt="">
+            </div>
+            <div class="row">
+                <img src="{% static "./Images/bg_5.jpg" %}" style="height: 230px;width: 200px;" alt="">
+            </div>
+            <div class="row">
+                <img src="{% static "./Images/bg_4.jpg" %}" style="height: 230px;width: 200px;" alt="">
+            </div>
+        </div>
+        <div class="gallary-card">
+            <div class="row">
+                <img src="{% static "./Images/gallery-1.jpg" %}" style="height: 230px;width: 200px;" alt="">
+            </div>
+            <div class="row">
+                <img src="{% static "./Images/gallery-2.jpg" %}" style="height: 230px;width: 200px;" alt="">
+            </div>
+            <div class="row">
+                <img src="{% static "./Images/gallery-3.jpg" %}" style="height: 230px;width: 200px;" alt="">
+            </div>
+            <div class="row">
+                <img src="{% static "./Images/gallery-4.jpg" %}" style="height: 230px;width: 200px;" alt="">
+            </div>
+            <div class="row">
+                <img src="{% static "./Images/gallery-5.jpg" %}" style="height: 230px;width: 200px;" alt="">
+            </div>
+        </div>
+    </section>
+    <!-- Gallary Section End -->
+
+
+
+
+    <!-- Packages Section Start -->
+    <section class="packages" id="packages">
+        <div class="main-txt">
+            <h1>TOUR PACKAGES</h1>
+        </div>
+
+        <div class="card-content">
+            <div class="row">
+                <img src="{% static "./Images/united state.png" %}">
+                <div class="card-body">
+                    <h3>United States</h3>
+                    <p>A good traveler has no fixed plans and is not intent on arriving.</p>
+                    <div class="rating">
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                    </div>
+                    <h5>Price $999</h5>
+                    <button>Book Now</button>
+                </div>
+            </div>
+            <div class="row">
+                <img src="{% static "./Images/jordan.png" %}">
+                <div class="card-body">
+                    <h3>Jordan</h3>
+                    <p>A good traveler has no fixed plans and is not intent on arriving.</p>
+                    <div class="rating">
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                    </div>
+                    <h5>Price $999</h5>
+                    <button>Book Now</button>
+                </div>
+            </div>
+            <div class="row">
+                <img src="{% static "./Images/china.png" %}" alt="">
+                <div class="card-body">
+                    <h3>China</h3>
+                    <p>A good traveler has no fixed plans and is not intent on arriving.</p>
+                    <div class="rating">
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                    </div>
+                    <h5>Price $999</h5>
+                    <button>Book Now</button>
+                </div>
+            </div>
+            <div class="row">
+                <img src="{% static "./Images/Mexico.png" %}" alt="">
+                <div class="card-body">
+                    <h3>Mexico</h3>
+                    <p>A good traveler has no fixed plans and is not intent on arriving.</p>
+                    <div class="rating">
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                    </div>
+                    <h5>Price $999</h5>
+                    <button>Book Now</button>
+                </div>
+            </div>
+            <div class="row">
+                <img src="{% static "./Images/france.png" %}" alt="">
+                <div class="card-body">
+                    <h3>France</h3>
+                    <p>A good traveler has no fixed plans and is not intent on arriving.</p>
+                    <div class="rating">
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                    </div>
+                    <h5>Price $999</h5>
+                    <button>Book Now</button>
+                </div>
+            </div>
+            <div class="row">
+                <img src="{% static "./Images/Greece.png" %}" alt="">
+                <div class="card-body">
+                    <h3>Greece</h3>
+                    <p>A good traveler has no fixed plans and is not intent on arriving.</p>
+                    <div class="rating">
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                    </div>
+                    <h5>Price $999</h5>
+                    <button>Book Now</button>
+                </div>
+            </div>
+            <div class="row">
+                <img src="{% static "./Images/Spain.png" %}" alt="">
+                <div class="card-body">
+                    <h3>Spain</h3>
+                    <p>A good traveler has no fixed plans and is not intent on arriving.</p>
+                    <div class="rating">
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                    </div>
+                    <h5>Price $999</h5>
+                    <button>Book Now</button>
+                </div>
+            </div>
+            <div class="row">
+                <img src="{% static "./Images/Turkey.png" %}" alt="">
+                <div class="card-body">
+                    <h3>Turkey</h3>
+                    <p>A good traveler has no fixed plans and is not intent on arriving.</p>
+                    <div class="rating">
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                        <i class="fa-solid fa-star checked"></i>
+                    </div>
+                    <h5>Price $999</h5>
+                    <button>Book Now</button>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <!-- Packages Section End -->
+     <div class="container">
+        <div class="section-title">
+            <h1>Our Team Page</h1>
+        </div>
+
+        <div class="row">
+
+
+            <div class="column">
+                <div class="team">
+                    <div class="team-img">
+                        <img src="{% static "./Images/profile.png" %}" alt="Team Image">
+                    </div>
+                    <div class="team-content">
+                        <h2>Saksham Pratap</h2>
+                        <h3>CEO & Founder</h3>
+                        <p>Some text goes here that describes about team members</p>
+                        <h4 style="padding: 10px">abc@gmail.com</h4sty>
+                    </div>
+                    <div class="team-social">
+                        <a href="#" class="social-tw"> <i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-fb"> <i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-li"> <i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-in"> <i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-yt"> <i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="column">
+                <div class="team">
+                    <div class="team-img">
+                        <img src="{% static "./Images/profile.png" %}" style="height: 170px;" alt="Team Image">
+                    </div>
+                    <div class="team-content">
+                        <h2>Deepak Ahirwar</h2>
+                        <h3>Software Engineer</h3>
+                        <p>Some text goes here that describes about team members</p>
+                        <h4 style="padding: 10px">abc@gmail.com</h4>
+                    </div>
+                    <div class="team-social">
+                        <a href="#" class="social-tw"> <i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-fb"> <i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-li"> <i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-in"> <i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-yt"> <i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="column">
+                <div class="team">
+                    <div class="team-img">
+                        <img src="{% static "./Images/profile.png" %}" alt="Team Image">
+                    </div>
+                    <div class="team-content">
+                        <h2>Abhinav Rai</h2>
+                        <h3>Developer</h3>
+                        <p>Some text goes here that describes about team members</p>
+                        <h4 style="padding: 10px">abc@gmail.com</h4>
+                    </div>
+                    <div class="team-social">
+                        <a href="#" class="social-tw"> <i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-fb"> <i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-li"> <i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-in"> <i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-yt"> <i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="column">
+                <div class="team">
+                    <div class="team-img">
+                        <img src="{% static "./Images/profile.png" %}" style="height: 170px;" alt="Team Image">
+                    </div>
+                    <div class="team-content">
+                        <h2>Abhinav Rai</h2>
+                        <h3>Coder</h3>
+                        <p>Perfect Python Developer with 5 year Experience.</p>
+                        <h4 style="padding: 10px">atul800498@gmail.com</h4>
+                    </div>
+                    <div class="team-social">
+                        <a href="#" class="social-tw"> <i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-fb"> <i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-li"> <i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-in"> <i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-yt"> <i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Latest compiled and minified CSS -->
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
+
+<!-- Optional theme -->
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap-theme.min.css" integrity="sha384-rHyoN1iRsVXV4nD0JutlnGaslCJuC7uwjduW9SVrLvRYooPp2bWYgmgJQIXwl/Sp" crossorigin="anonymous">
+
+<!-- Latest compiled and minified JavaScript -->
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>
+<h1 style="font-weight: 700;text-align: center;">Popular Destination</h1>
+<div class="container our-services">
+  <div class="row">
+    <div class="col-sm-4">
+      <div class="flip-container">
+        <div class="flipper">
+          <div class="front" style="background: aliceblue !important;">
+            <img class="lazyload" src="{% static 'Images/burj.jpg' %}" style="width:250px;height:150px;">
+            <h3 style="color: black">Burj Khalifa</h3>
+          </div>
+          <div class="back" style="background:pink !important;">
+            <h5>DUBAI</h5>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Assumenda, distinctio.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-4">
+      <div class="flip-container">
+        <div class="flipper">
+          <div class="front" style="background: aliceblue;">
+             <img class="lazyload" src="{% static 'Images/imambada.jpg' %}" style="width:250px;height:150px;">
+            <h3 style="color: black">IMAMBADA</h3>
+          </div>
+          <div class="back" style="background: aquamarine;">
+            <h5>LUCKNOW</h5>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Assumenda, distinctio.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-4">
+      <div class="flip-container">
+        <div class="flipper">
+          <div class="front" style="background: aliceblue;">
+            <img class="lazyload" src="{% static 'Images/pyramids.jpg' %}" style="width:250px;height:150px;">
+            <h3 style="color: black">PYRAMIDS</h3>
+          </div>
+          <div class="back" style="background: lightcoral;">
+            <h5>RAJASTHAN</h5>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Assumenda, distinctio.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <div class="row">
+    <div class="col-sm-4">
+      <div class="flip-container">
+        <div class="flipper">
+          <div class="front" style="background: aliceblue !important;">
+            <img class="lazyload" src="{% static 'Images/f2.jpeg' %}" style="width:250px;height:150px;">
+            <h3 style="color: black">UNITED STATE</h3>
+          </div>
+          <div class="back" style="background:pink !important;">
+            <h5>AMERICA</h5>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Assumenda, distinctio.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-4">
+      <div class="flip-container">
+        <div class="flipper">
+          <div class="front" style="background: aliceblue;">
+             <img class="lazyload" src="{% static 'Images/bentota.jpg' %}" style="width:250px;height:150px;">
+            <h3 style="color: black">BENTOTA</h3>
+          </div>
+          <div class="back" style="background: aquamarine;">
+            <h5>INDONESIA</h5>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Assumenda, distinctio.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-4">
+      <div class="flip-container">
+        <div class="flipper">
+          <div class="front" style="background: aliceblue;">
+            <img class="lazyload" src="{% static 'Images/abudhabhi.jpeg' %}" style="width:250px;height:150px;">
+            <h3 style="color: black">ABUDHABI</h3>
+          </div>
+          <div class="back" style="background: lightcoral;">
+            <h5>DUBAI</h5>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Assumenda, distinctio.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+<div class="offers">
+        <h1>Best Tour Package Offers For You</h1>
+        <p>Choose Your Next Destination</p>
+        <div class="cards">
+            <div class="card">
+                <h3>Lotus-Delhi</h3>
+                <div class="img_text">
+                    <img src="{% static "./Images/lotus temple.jpg" %}" alt="">
+                    <h4>Included Air Ticket, Hotel, Breakfast, Tour, Airport Transfer</h4>
+                </div>
+                <div class="cont_bx">
+                    <div class="price">
+                        <div class="heart_chat">
+                            <i class="bi bi-heart-fill"><span>86415</span></i>
+                            <i class="bi bi-chat-fill"><span>4586</span></i>
+                        </div>
+                        <div class="info_price">
+                            <a href="#">More Info</a>
+                            <h4>$2648</h4>
+                        </div>
+                    </div>
+                    <div class="days">5 Days <br> INDIA</div>
+                </div>
+            </div>
+            <div class="card">
+                <h3>Burj Khalifa-DXB</h3>
+                <div class="img_text">
+                    <img src="{% static "./Images/burj.jpg" %}" alt="">
+                    <h4>Included Air Ticket, Hotel, Breakfast, Tour, Airport Transfer</h4>
+                </div>
+                <div class="cont_bx">
+                    <div class="price">
+                        <div class="heart_chat">
+                            <i class="bi bi-heart-fill"><span>86415</span></i>
+                            <i class="bi bi-chat-fill"><span>4586</span></i>
+                        </div>
+                        <div class="info_price">
+                            <a href="#">More Info</a>
+                            <h4>$2648</h4>
+                        </div>
+                    </div>
+                    <div class="days">5 Days <br> DUBAI</div>
+                </div>
+            </div>
+            <div class="card">
+                <h3>Piramids-Egypt</h3>
+                <div class="img_text">
+                    <img src="{% static "./Images/pyramids.jpg" %}" alt="">
+                    <h4>Included Air Ticket, Hotel, Breakfast, Tour, Airport Transfer</h4>
+                </div>
+                <div class="cont_bx">
+                    <div class="price">
+                        <div class="heart_chat">
+                            <i class="bi bi-heart-fill"><span>86415</span></i>
+                            <i class="bi bi-chat-fill"><span>4586</span></i>
+                        </div>
+                        <div class="info_price">
+                            <a href="#">More Info</a>
+                            <h4>$2648</h4>
+                        </div>
+                    </div>
+                    <div class="days">5 Days <br>EGYPT</div>
+                </div>
+            </div>
+            <div class="card">
+                <h3>Mountain-Vietnam</h3>
+                <div class="img_text">
+                    <img src="{% static "./Images/vietnam.jpg" %}" alt="">
+                    <h4>Included Air Ticket, Hotel, Breakfast, Tour, Airport Transfer</h4>
+                </div>
+                <div class="cont_bx">
+                    <div class="price">
+                        <div class="heart_chat">
+                            <i class="bi bi-heart-fill"><span>86415</span></i>
+                            <i class="bi bi-chat-fill"><span>4586</span></i>
+                        </div>
+                        <div class="info_price">
+                            <a href="#">More Info</a>
+                            <h4>$2648</h4>
+                        </div>
+                    </div>
+                    <div class="days">5 Days <br>Vt</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+<div class="destination">
+        <div class="des_bx">
+            <h4>Our Destination</h4>
+            <p>Choose Your Next Destination</p>
+            <li>India</li>
+            <li>Dubai</li>
+            <li>USA</li>
+            <li>Vietnam</li>
+            <li>Russia</li>
+            <li>Brazil</li>
+            <h6>Included: Air Ticket, Hotel, Breakfast, Tours, Airport Transfer</h6>
+            <button>MORE INFO</button>
+        </div>
+        <div class="img_bx">
+              <img src="{% static "./Images/flight.jpeg" %}" alt="">
+            <div class="msg">
+               <img src="{% static "./Images/india1.jpg" %}" alt="">
+                <div class="cont">
+                    <h4>India</h4>
+                    <div class="icon">
+                        <i class="bi bi-heart-fill"><span>86415</span></i>
+                        <i class="bi bi-chat-fill"><span>4586</span></i>
+                    </div>
+                </div>
+            </div>
+            <div class="msg">
+                <img src="{% static "./Images/us flag.jpg" %}" alt="">
+                <div class="cont">
+                    <h4>US</h4>
+                    <div class="icon">
+                        <i class="bi bi-heart-fill"><span>86415</span></i>
+                        <i class="bi bi-chat-fill"><span>4586</span></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Book Section Start -->
+    <section class="book" id="book">
+        <div class="book-img">
+            <img src="{% static "./Images/book-img.png" %}" alt="">
+        </div>
+        <div class="book-form">
+            <h5>BOOK YOUR DESTINATION</h5>
+            <form action="#">
+                <input type="text" placeholder="Where To" required>
+                <input type="text" placeholder="How Many" required>
+                <input type="date" placeholder="Arrivals" required>
+                <input type="date" placeholder="Leaving" required>
+                <textarea name="" id="" cols="5" rows="5" placeholder="Enter Your Name & Details"></textarea>
+                <input type="submit" value="Book Now" class="submit" required>
+            </form>
+        </div>
+    </section>
+    <!-- Book Section End -->
+
+
+
+
+    <!-- Section Reviews Start -->
+    <section class="reviews" id="reviews">
+        <div class="main-txt">
+            <h3>What Custommers Say</h3>
+        </div>
+        <div class="card-content">
+            <div class="row">
+                <h5><img src="{% static "./Images/pic-1.png" %}" alt="">Thalapathy Vijay</h5>
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p> Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+
+            </div>
+            <div class="row">
+                <h5><img src="{% static "./Images/pic-2.png" %}"alt="">Rashmika Mandhana</h5>
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+
+            </div>
+            <div class="row">
+                <h5><img src="{% static "./Images/pic-3.png" %}" alt="">Vijay Devokonda</h5>
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+
+            </div>
+        </div>
+    </section>
+    <!-- Section Reviews End -->
+
+
+    <main class="main">
+<h1 style="color: black;font-weight: 700;text-align: center">BLOG</h1>
+        <section class="card-area">
+
+            <!-- Card: City -->
+            <section class="card-section">
+                <div class="card">
+                    <div class="flip-card">
+                        <div class="flip-card__container">
+                            <div class="card-front">
+                                <div class="card-front__tp card-front__tp--city">
+                                    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+                                    viewBox="0 0 60 60" style="enable-background:new 0 0 60 60;" xml:space="preserve" class="card-front__icon">
+                               <g>
+                                   <path d="M49.7,22c-1.1,0-2,0.9-2,2v32.2c0,1.1,0.9,2,2,2s2-0.9,2-2V24C51.7,22.9,50.8,22,49.7,22z"/>
+                                   <path d="M13,29.5c1.1,0,2-0.9,2-2s-0.9-2-2-2H5.7v-3h20.8c1.1,0,2-0.9,2-2s-0.9-2-2-2H5.7v-3h20.8c1.1,0,2-0.9,2-2s-0.9-2-2-2H5.7
+                                       V7.1h24.8v15.3c0,1.1,0.9,2,2,2s2-0.9,2-2V5.1c0-1.1-0.9-2-2-2H3.7c-1.1,0-2,0.9-2,2v51c0,1.1,0.9,2,2,2s2-0.9,2-2V36.5H13
+                                       c1.1,0,2-0.9,2-2s-0.9-2-2-2H5.7v-3H13z"/>
+                                   <path d="M58,11.9c0-0.1,0-0.1,0-0.2c0-0.1,0-0.1-0.1-0.2c0-0.1,0-0.1-0.1-0.2c0-0.1-0.1-0.1-0.1-0.2c0,0,0-0.1-0.1-0.1c0,0,0,0,0,0
+                                       c0-0.1-0.1-0.1-0.1-0.2c0,0-0.1-0.1-0.1-0.1c0,0-0.1-0.1-0.1-0.1c-0.1,0-0.1-0.1-0.2-0.1c0,0-0.1-0.1-0.2-0.1
+                                       c-0.1,0-0.1-0.1-0.2-0.1c-0.1,0-0.1,0-0.2-0.1c-0.1,0-0.1,0-0.2-0.1c0,0-0.1,0-0.1,0c-0.1,0-0.2,0-0.2,0c0,0,0,0,0,0
+                                       c0,0-0.1,0-0.1,0c-0.1,0-0.2,0-0.2,0c-0.1,0-0.1,0-0.2,0c-0.1,0-0.1,0-0.2,0.1c-0.1,0-0.1,0.1-0.2,0.1c0,0-0.1,0-0.1,0.1l-12.6,7.8
+                                       c0,0,0,0,0,0c-0.1,0-0.1,0.1-0.2,0.1c0,0-0.1,0.1-0.1,0.1c0,0-0.1,0.1-0.1,0.1c0,0-0.1,0.1-0.1,0.2c0,0.1-0.1,0.1-0.1,0.2
+                                       c0,0.1-0.1,0.1-0.1,0.2c0,0.1,0,0.1-0.1,0.2c0,0.1,0,0.1-0.1,0.2c0,0.1,0,0.1,0,0.2c0,0.1,0,0.1,0,0.2c0,0,0,0,0,0v5.4H22.1
+                                       c-1.1,0-2,0.9-2,2v28.9c0,1.1,0.9,2,2,2s2-0.9,2-2V29.3h17.3v26.9c0,1.1,0.9,2,2,2s2-0.9,2-2V21l8.6-5.3v40.5c0,1.1,0.9,2,2,2
+                                       s2-0.9,2-2V12.1C58,12,58,12,58,11.9z"/>
+                                   <path d="M28,31L28,31c-1.1,0-2,0.9-2,2s0.9,2,2,2s2-0.9,2-2S29.1,31,28,31z"/>
+                                   <path d="M33.5,31L33.5,31c-1.1,0-2,0.9-2,2s0.9,2,2,2c1.1,0,2-0.9,2-2S34.6,31,33.5,31z"/>
+                                   <path d="M28,36L28,36c-1.1,0-2,0.9-2,2s0.9,2,2,2s2-0.9,2-2S29.1,36,28,36z"/>
+                                   <path d="M33.5,36L33.5,36c-1.1,0-2,0.9-2,2s0.9,2,2,2c1.1,0,2-0.9,2-2S34.6,36,33.5,36z"/>
+                               </g>
+                               </svg>
+
+                               <h2 class="card-front__heading">
+                                City break
+                            </h2>
+                            <p class="card-front__text-price">
+                                From £29
+                            </p>
+                                </div>
+
+                                <div class="card-front__bt">
+                                    <p class="card-front__text-view card-front__text-view--city">
+                                        View me
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="card-back">
+                                <video class="video__container" autoplay muted loop>
+                                    <source class="video__media" src="{% static "./Images/city.mp4" %}" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="inside-page">
+                        <div class="inside-page__container">
+                            <h3 class="inside-page__heading inside-page__heading--city">
+                                For urban lovers
+                            </h3>
+                            <p class="inside-page__text">
+                               As cities never sleep, there are always something going on, no matter what time!
+                            </p>
+                            <a href="#" class="inside-page__btn inside-page__btn--city">View deals</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Card: Ski -->
+            <section class="card-section">
+                <div class="card">
+                    <div class="flip-card">
+                        <div class="flip-card__container">
+                            <div class="card-front">
+                                <div class="card-front__tp card-front__tp--ski">
+                                    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+                                    viewBox="0 0 60 60" style="enable-background:new 0 0 60 60;" xml:space="preserve" class="card-front__icon">
+                               <g>
+                                   <path d="M58.8,54.5L38.5,19.3c-0.4-0.6-1-1-1.7-1s-1.4,0.4-1.7,1L14.8,54.5c-0.4,0.6-0.4,1.4,0,2c0.4,0.6,1,1,1.7,1h40.6
+                                       c0.7,0,1.4-0.4,1.7-1C59.2,55.9,59.2,55.1,58.8,54.5z M36.8,24.3l5.8,10c-0.5-0.2-1.1-0.3-1.7-0.3c-2.5,0-3.7,1.5-4.6,2.5
+                                       c-0.7,0.9-1,1.1-1.5,1.1s-0.8-0.2-1.5-1.1c-0.6-0.7-1.3-1.5-2.4-2.1L36.8,24.3z M20,53.5l8.9-15.4c0.5,0,0.7,0.3,1.4,1.1
+                                       c0.8,1,2.1,2.5,4.6,2.5s3.7-1.5,4.6-2.5c0.7-0.9,1-1.1,1.5-1.1c0.5,0,0.8,0.2,1.5,1.1c0.8,1,2.1,2.5,4.5,2.5l6.8,11.8H20z"/>
+                                   <path d="M14.7,51.5c1.1,0,2-0.9,2-2s-0.9-2-2-2H6.4l9.1-15.7c0.6,0.6,1.5,1.3,2.9,1.3c1.8,0,2.8-1.2,3.3-1.8
+                                       c0.1-0.1,0.2-0.2,0.3-0.3c0.1,0.1,0.2,0.2,0.3,0.3c0.5,0.6,1.5,1.8,3.3,1.8c1.1,0,2-0.9,2-2c0-1.1-0.9-2-1.9-2
+                                       c-0.1-0.1-0.2-0.2-0.3-0.4c-0.5-0.6-1.5-1.8-3.3-1.8c-1.8,0-2.8,1.2-3.3,1.8c-0.1,0.1-0.2,0.2-0.3,0.3c-0.1-0.1-0.2-0.2-0.3-0.3
+                                       c-0.1-0.2-0.3-0.4-0.5-0.6l5.7-9.9l3.8,6.6c0.6,1,1.8,1.3,2.7,0.7c1-0.6,1.3-1.8,0.7-2.7L25,13.2c-0.4-0.6-1-1-1.7-1
+                                       s-1.4,0.4-1.7,1l-8.4,14.5c-0.1,0.1-0.2,0.3-0.3,0.4L1.2,48.5c0,0,0,0.1,0,0.1c0,0.1-0.1,0.1-0.1,0.2c0,0.1,0,0.1-0.1,0.2
+                                       c0,0.1,0,0.1,0,0.2c0,0.1,0,0.1,0,0.2c0,0,0,0.1,0,0.1c0,0,0,0,0,0.1c0,0.1,0,0.1,0,0.2c0,0.1,0,0.1,0,0.2C1,50,1,50,1,50.1
+                                       c0,0.1,0,0.1,0.1,0.2c0,0.1,0.1,0.1,0.1,0.2c0,0.1,0.1,0.1,0.1,0.2c0,0.1,0.1,0.1,0.1,0.2c0,0,0.1,0.1,0.1,0.1c0,0,0.1,0.1,0.1,0.1
+                                       c0.1,0,0.1,0.1,0.2,0.1c0,0,0,0,0.1,0c0,0,0.1,0,0.1,0c0.1,0.1,0.2,0.1,0.3,0.1c0,0,0.1,0,0.1,0c0.1,0,0.3,0.1,0.5,0.1c0,0,0,0,0,0
+                                       c0,0,0,0,0,0c0,0,0,0,0,0H14.7z"/>
+                                   <path d="M40.7,12.3h3.1l-2.2,2.2c-0.6,0.6-0.6,1.5,0,2.1c0.3,0.3,0.7,0.4,1.1,0.4s0.8-0.1,1.1-0.4l2.2-2.2v3.1
+                                       c0,0.8,0.7,1.5,1.5,1.5s1.5-0.7,1.5-1.5v-3.1l2.2,2.2c0.3,0.3,0.7,0.4,1.1,0.4s0.8-0.1,1.1-0.4c0.6-0.6,0.6-1.5,0-2.1l-2.2-2.2h3.1
+                                       c0.8,0,1.5-0.7,1.5-1.5s-0.7-1.5-1.5-1.5h-3.1l2.2-2.2c0.6-0.6,0.6-1.5,0-2.1c-0.6-0.6-1.5-0.6-2.1,0L49,7.2V4
+                                       c0-0.8-0.7-1.5-1.5-1.5S46,3.2,46,4v3.1l-2.2-2.2c-0.6-0.6-1.5-0.6-2.1,0c-0.6,0.6-0.6,1.5,0,2.1l2.2,2.2h-3.1
+                                       c-0.8,0-1.5,0.7-1.5,1.5S39.9,12.3,40.7,12.3z"/>
+                               </g>
+                               </svg>
+                                               <h2 class="card-front__heading">
+                                                   Ski trip
+                                               </h2>
+                                               <p class="card-front__text-price">
+                                                   From £199
+                                               </p>
+                                </div>
+
+                                <div class="card-front__bt">
+                                    <p class="card-front__text-view card-front__text-view--ski">
+                                        View me
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="card-back">
+                                <video class="video__container" autoplay muted loop>
+                                    <source class="video__media" src="{% static "./Images/ski trip.mp4" %}" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="inside-page">
+                        <div class="inside-page__container">
+                            <h3 class="inside-page__heading inside-page__heading--ski">
+                                For snow lovers
+                            </h3>
+                            <p class="inside-page__text">
+                               Love snow? Why not take up exciting ski-in sessions and hit the slope?
+                            </p>
+                            <a href="#" class="inside-page__btn inside-page__btn--ski">View deals</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Card: Beach -->
+            <section class="card-section">
+                <div class="card">
+                    <div class="flip-card">
+                        <div class="flip-card__container">
+                            <div class="card-front">
+                                <div class="card-front__tp card-front__tp--beach">
+                                    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+                                    viewBox="0 0 60 60" style="enable-background:new 0 0 60 60;" xml:space="preserve" class="card-front__icon">
+                               <path d="M57.2,28h-7.4c-0.4-4-2-7.7-4.4-10.6l3.2-3.2c0.8-0.8,0.8-2,0-2.8c-0.8-0.8-2-0.8-2.8,0l-3.2,3.2c-3-2.4-6.6-4-10.6-4.4V2.8
+                                   c0-1.1-0.9-2-2-2s-2,0.9-2,2v7.4c-4,0.4-7.7,2-10.6,4.4l-3.2-3.2c-0.8-0.8-2-0.8-2.8,0c-0.8,0.8-0.8,2,0,2.8l3.2,3.2
+                                   c-2.4,3-4,6.6-4.4,10.6H2.8c-1.1,0-2,0.9-2,2s0.9,2,2,2h7.4c0.4,4,2,7.7,4.4,10.6l-3.2,3.2c-0.8,0.8-0.8,2,0,2.8
+                                   c0.4,0.4,0.9,0.6,1.4,0.6s1-0.2,1.4-0.6l3.2-3.2c3,2.4,6.6,4,10.6,4.4v7.4c0,1.1,0.9,2,2,2s2-0.9,2-2v-7.4c4-0.4,7.7-2,10.6-4.4
+                                   l3.2,3.2c0.4,0.4,0.9,0.6,1.4,0.6s1-0.2,1.4-0.6c0.8-0.8,0.8-2,0-2.8l-3.2-3.2c2.4-3,4-6.6,4.4-10.6h7.4c1.1,0,2-0.9,2-2
+                                   S58.3,28,57.2,28z M30,45.9c-8.8,0-15.9-7.2-15.9-15.9c0-8.8,7.2-15.9,15.9-15.9c8.8,0,15.9,7.2,15.9,15.9
+                                   C45.9,38.8,38.8,45.9,30,45.9z"/>
+                               </svg>
+
+                                               <h2 class="card-front__heading">
+                                                   Beach time
+                                               </h2>
+                                               <p class="card-front__text-price">
+                                                   From £229
+                                               </p>
+                                </div>
+
+                                <div class="card-front__bt">
+                                    <p class="card-front__text-view card-front__text-view--beach">
+                                        View me
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="card-back">
+                                <video class="video__container" autoplay muted loop>
+                                    <source class="video__media" src="{% static "./Images/beach time.mp4" %}" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="inside-page">
+                        <div class="inside-page__container">
+                            <h3 class="inside-page__heading inside-page__heading--beach">
+                                For sun lovers
+                            </h3>
+                            <p class="inside-page__text">
+                               Relax and get sun-kissed tan in the sea or take up surfting for an adventure!
+                            </p>
+                            <a href="#" class="inside-page__btn inside-page__btn--beach">View deals</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Card: Camping -->
+            <section class="card-section">
+                <div class="card">
+                    <div class="flip-card">
+                        <div class="flip-card__container">
+                            <div class="card-front">
+                                <div class="card-front__tp card-front__tp--camping">
+                                    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+                                    viewBox="0 0 60 60" style="enable-background:new 0 0 60 60;" xml:space="preserve" class="card-front__icon">
+                               <path d="M57,52.1c0-0.4-0.1-0.7-0.3-1.1l-6.3-10.8L32.4,9l2.3-4c0.6-1,0.2-2.2-0.7-2.7c-1-0.6-2.2-0.2-2.7,0.7L30,5.2L28.7,3
+                                   c-0.6-1-1.8-1.3-2.7-0.7c-1,0.6-1.3,1.8-0.7,2.7l2.3,4l-18,31.1L3.3,51C3.1,51.3,3,51.7,3,52.1c0,0.4,0.1,0.7,0.3,1
+                                   c0.4,0.6,1,1,1.7,1h50c0.7,0,1.4-0.4,1.7-1C56.9,52.8,57,52.4,57,52.1z M34.7,49.8C34.2,50,32.1,50,30,50s-4.2,0-4.7-0.2
+                                   c-0.2-0.5-0.2-2.1-0.2-3.6l0-4.3c0-2.7,2.2-4.9,4.9-4.9s4.9,2.2,4.9,4.9l0,4.3C34.9,47.7,34.9,49.3,34.7,49.8z M13.1,42.1L28,16.5
+                                   v16.7c-3.9,0.9-6.9,4.4-6.9,8.6l0,4.3c0,1.7,0,2.9,0.2,4H8.5L13.1,42.1z M38.7,50.1c0.2-1,0.2-2.3,0.2-4l0-4.3
+                                   c0-4.2-2.9-7.7-6.9-8.6V16.5l15,25.7l4.6,7.9H38.7z"/>
+                               </svg>
+                                               <h2 class="card-front__heading">
+                                                   Camping trek
+                                               </h2>
+                                               <p class="card-front__text-price">
+                                                   From £129
+                                               </p>
+                                </div>
+
+                                <div class="card-front__bt">
+                                    <p class="card-front__text-view card-front__text-view--camping">
+                                        View me
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="card-back">
+                                <video class="video__container" autoplay muted loop>
+                                    <source class="video__media" src="{% static "./Images/campegin terk.mp4" %}" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="inside-page">
+                        <div class="inside-page__container">
+                            <h3 class="inside-page__heading inside-page__heading--camping">
+                                For nature lovers
+                            </h3>
+                            <p class="inside-page__text">
+                               Get your boots on for some hiking and explore all the beautiful scenery of nature!
+                            </p>
+                            <a href="#" class="inside-page__btn inside-page__btn--camping">View deals</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+    </main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Contact Section Start -->
+    <section class="contact" id="contact">
+        <div class="contact-text">
+            <h2>Get In <span>Touch</span></h2>
+            <p>Please log in using your personal information to stay connected with us.</p>
+            <p>To become a part of our community, please sign up using your personal information.</p>
+            <div class="list">
+                <li><a href="#">+9200000000000000</a></li>
+                <li><a href="#">example@gmail.com</a></li>
+
+            </div>
+        </div>
+
+        <div class="contact-form">
+            <form action="#">
+                <input type="text" placeholder="Name" required>
+                <input type="number" placeholder="Phone" required>
+                <input type="email" placeholder="Email" required>
+                <textarea name="" id="" cols="35" rows="10" placeholder="Message" required></textarea>
+                <input type="submit" value="Send" class="submit" required>
+            </form>
+        </div>
+
+    </section>
+    <!-- Contact Section End -->
+<script src="https://static.elfsight.com/platform/platform.js" data-use-service-core defer></script>
+<div class="elfsight-app-9bf16260-2f48-4a37-861c-8788c408efa2"></div>
+
+
+
+
+    <footer id="footer">
+        <div class="footer-content">
+            <div class="row" id="row1">
+                <a href="#" id="footer-logo">Trusted Travel Agency</a>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Reiciendis ratione voluptatem asperiores minima quidem quibusdam tenetur eligendi eaque incidunt. Laudantium?</p>
+                <div class="socail-links">
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-youtube"></i>
+                    <i class="fa-brands fa-pinterest-p"></i>
+                </div>
+            </div>
+            <div class="row" id="row2">
+                <h3>UseFull Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Packages</a></li>
+                    <li><a href="#">Book</a></li>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Contact us</a></li>
+                </ul>
+            </div>
+            <div class="row" id="row3">
+                <h3>Other Links</h3>
+                <ul>
+                    <li><a href="#">Web Design</a></li>
+                    <li><a href="#">App Design</a></li>
+                    <li><a href="#">Game Design</a></li>
+                    <li><a href="#">Term & Condition</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="row" id="row4">
+                <h3>Download App</h3>
+                <img src="{% static "./Images/app.png" %}"alt="">
+            </div>
+        </div>
+
+    </footer>
+
+
+
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js'></script>
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/Swiper/6.4.5/swiper-bundle.min.js'></script><script  src="script.js"></script>
+
+
+
+
+<script>
+
+
+var swiper = new Swiper('.swiper-container', {
+  slidesPerView: 1,
+  spaceBetween: 20,
+  effect: 'fade',
+  loop: true,
+  speed: 300,
+  mousewheel: {
+    invert: false,
+  },
+  pagination: {
+    el: '.swiper-pagination',
+    clickable: true,
+    dynamicBullets: true
+  },
+  // Navigation arrows
+  navigation: {
+    nextEl: '.swiper-button-next',
+    prevEl: '.swiper-button-prev',
+  }
+});
+</script>
+ <!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js" integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/js/bootstrap.min.js" integrity="sha384-ChfqqxuZUCnJSK3+MXmPNIyE6ZbWh2IMqE241rYiqJxyMiZ6OW/JmZQ5stwEULTy" crossorigin="anonymous"></script>
+      <script src="https://cdn.linearicons.com/free/1.0.0/svgembedder.min.js"></script>
+</body>
+</html>

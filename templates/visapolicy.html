@@ -1,0 +1,847 @@
+{% extends "master.html" %}
+{% block section %}
+ <title>Visa PolicyPage</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel='stylesheet' href='https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css'>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <script src="js/jquery.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <link href="style3.css" rel="stylesheet">
+    <link href="media.css" rel="stylesheet">
+    <title>Visa Policy Page</title>
+{% load static %}
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/* Hero Section Start */
+header .content {
+    position: relative;
+    width: 100%;
+    height: 70%;
+}
+
+header .content::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 80%;
+   background: url('{% static "Images/flight.jpeg" %}');
+    border-radius: 10px;
+    z-index: -1;
+}
+
+header .content .cont_bx {
+    width: 500px;
+    height: auto;
+    color: white;
+    padding: 30px;
+}
+
+header .content .cont_bx h1 {
+    line-height: 40px;
+    font-weight: 800;
+}
+
+header .content .cont_bx p {
+    font-size: 14px;
+    font-weight: 400;
+    color: rgb(241, 241, 241);
+}
+
+header .content .cont_bx button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: 2px solid black;
+    background: black;
+    color: white;
+    outline: none;
+    cursor: pointer;
+    transition: .3s linear;
+}
+
+header .content .cont_bx button:hover {
+    background: rgb(113, 113, 113);
+    border: 2px solid rgb(113, 113, 113);
+}
+
+header .trip_bx {
+    position: relative;
+    width: 95%;
+    height: auto;
+    margin: auto;
+}
+
+header .trip_bx .search_bx {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 60%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border-radius: 5px;
+    box-shadow: 0px 10px 25px rgb(114, 114, 114);
+    z-index: 1;
+    padding: 10px 20px;
+}
+
+header .trip_bx .search_bx .card {
+    width: 200px;
+    height: 100%;
+}
+
+header .trip_bx .search_bx .card h4 {
+    font-size: 15px;
+    margin: 0;
+    font-weight: 700;
+}
+
+header .trip_bx .search_bx .card h4 .bi {
+    position: absolute;
+    font-size: 13px;
+    margin: 2px 0px 0px 5px;
+    transition: .3s linear;
+}
+
+header .trip_bx .search_bx .card input {
+    margin-top: 3px;
+    padding: 5px 0px;
+    border: none;
+    outline: none;
+    font-size: 13px;
+}
+
+header .trip_bx .search_bx input[type="button"] {
+    background: black;
+    color: white;
+    border: none;
+    outline: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    transition: .3s linear;
+    cursor: pointer;
+}
+
+header .trip_bx .search_bx input[type="button"]:hover {
+    background: gray;
+}
+
+header .trip_bx .travel_bx {
+    position: relative;
+    width: 100%;
+    height: auto;
+    margin: auto;
+    top: 30px;
+    border-radius: 10px;
+    padding-bottom: 20px;
+    box-shadow: 0px 20px 25px -10px rgb(165, 165, 165);
+}
+
+header .trip_bx .travel_bx::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    background: rgb(241, 241, 241, .7);
+    backdrop-filter: blur(5px);
+    z-index: -1;
+}
+
+header .trip_bx .travel_bx h4 {
+    margin: 0;
+    padding: 60px 0px 15px 1.7%;
+}
+
+header .trip_bx .travel_bx .cards {
+    width: 96%;
+    height: auto;
+    margin: 0px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header .trip_bx .travel_bx .cards .card {
+    width: 220px;
+    height: 180px;
+}
+
+header .trip_bx .travel_bx .cards .card h3 {
+    margin: 0px 0px 10px 0px;
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+header .trip_bx .travel_bx .cards .card h3 img {
+    width: 20px;
+    height: 20px;
+    margin-left: 5px;
+}
+
+header .trip_bx .travel_bx .cards .card img {
+    width: 100%;
+    height: 50%;
+}
+
+header .trip_bx .travel_bx .cards .card .btn_city {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header .trip_bx .travel_bx .cards .card .btn_city a {
+    text-decoration: none;
+    background: black;
+    color: white;
+    border-radius: 20px;
+    padding: 6px 20px;
+    font-size: 11px;
+    transition: .3s linear;
+}
+
+header .trip_bx .travel_bx .cards .card .btn_city a:hover {
+    background: gray;
+}
+
+header .trip_bx .travel_bx .cards .card .btn_city h5 {
+    font-size: 11px;
+    font-weight: 500;
+    margin: 0;
+    margin-top: 5px;
+    line-height: 15px;
+}
+
+header .trip_bx .travel_bx .cards .card .btn_city h5 span {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* Responsive */
+@media screen and (max-width: 1485px) {
+    .offers {
+        width: 65%;
+    }
+}
+
+@media screen and (max-width: 1373px) {
+    .offers {
+        width: 72%;
+    }
+}
+
+@media screen and (max-width: 1250px) {
+    header {
+        width: 90%;
+    }
+
+    .offers {
+        width: 82%;
+    }
+
+    .destination {
+        width: 55%;
+    }
+}
+
+@media screen and (max-width: 1100px) {
+    header {
+        width: 95%;
+    }
+
+    header .trip_bx .search_bx {
+        width: 70%;
+    }
+
+    header .trip_bx .travel_bx .cards {
+        overflow: auto;
+    }
+
+    header .trip_bx .travel_bx .cards .card {
+        max-width: 220px;
+        margin-right: 10px;
+    }
+
+    .offers {
+        width: 95%;
+    }
+
+    .destination {
+        width: 60%;
+    }
+}
+
+@media screen and (max-width: 950px) {
+    header .trip_bx .search_bx {
+        width: 85%;
+    }
+
+    header .trip_bx .travel_bx .card {
+        margin-right: 8px;
+    }
+
+    .destination {
+        width: 75%;
+    }
+}
+
+@media screen and (max-width: 714px) {
+    header {
+        width: 100%;
+    }
+
+    header nav ul {
+        position: absolute;
+        width: 100px;
+        height: auto;
+        flex-direction: column;
+        background: white;
+        border-radius: 5px;
+        box-shadow: 0px 0px 10px gray;
+        justify-content: center;
+        top: -100%;
+        right: 30%;
+        z-index: 999999999999;
+        padding: 10px 20px;
+        transition: 1s linear;
+    }
+    /* javascript class*/
+    header nav .ul_active{
+        top: -100%;
+    }
+    header nav ul li {
+        padding: 8px 0px;
+        text-align: center;
+    }
+    header nav .bi-three-dots{
+        display: unset;
+    }
+    header .trip_bx .search_bx {
+        width: 93%;
+    }
+    .offers{
+        width: 75%;
+    }
+}
+@media screen and (max-width: 650px){
+    header .trip_bx .search_bx .card {
+        width: 140px;
+    }
+    header .trip_bx .search_bx input[type="button"] {
+        position: absolute;
+        right: 10px;
+        bottom: -43px;
+        font-size: 13px;
+    }
+    .offers{
+        width: 85%;
+        margin-top: 40px;
+    }
+    .destination{
+        width: 100%;
+        flex-direction: column-reverse;
+    }
+    .destination  .des_bx, .img_bx{
+        position: relative;
+        width: 55%;
+        height: auto;
+    }
+    .destination  .des_bx{
+        margin-top: 30px;
+    }
+}
+@media screen and (max-width: 541px){
+    header .content .cont_bx{
+        width: 85%;
+    }
+    header .content .cont_bx h1{
+        width: 300px;
+        font-size: 22px;
+    }
+    header .content .cont_bx p{
+        width: 300px;
+        font-size: 12px;
+    }
+    header .trip_bx .search_bx {
+        width: 89%;
+    }
+    header .trip_bx .search_bx .card{
+        width: 110px;
+    }
+    header .trip_bx .search_bx .card input{
+        width: 100%;
+    }
+    .offers h1{
+        font-size: 22px;
+    }
+    .offers p{
+        font-size: 14px;
+    }
+    .offers .cards{
+        justify-content: center;
+    }
+    .destination  .des_bx, .img_bx{
+        width: 80%;
+    }
+}
+@media screen and (max-width: 411px){
+    .offers{
+        margin-top: 80px;
+    }
+    .destination .img_bx .msg:nth-child(2){
+        left: 50%;
+    }
+    footer p{
+        width: 330px;
+        font-size: 12px;
+    }
+    footer ul li{
+        margin-right: 20px;
+    }
+}
+@media screen and (max-width: 375px){
+    .offers{
+        margin-top: 15px;
+    }
+}
+
+
+/* Header Section End */
+
+/* Offer Package Section Start */
+.offers {
+    width: 70%;
+    height: auto;
+    margin: auto;
+    margin-top: 100px;
+    transition: .5s linear;
+}
+
+.offers h1 {
+    font-weight: 600;
+    text-align: center;
+    margin: 0;
+}
+
+.offers p {
+    font-weight: 500;
+    text-align: center;
+    margin: 0;
+}
+
+.offers .cards {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.offers .cards .card {
+    position: relative;
+    width: 200px;
+    height: 350px;
+    margin: 3px;
+}
+
+.offers .cards .card h3 {
+    width: 140px;
+    padding: 6px 0px;
+    background: rgb(165, 243, 165);
+    border-radius: 20px;
+    font-size: 12px;
+    display: grid;
+    place-items: center;
+    margin: auto;
+}
+
+.offers .cards .card .img_text {
+    position: relative;
+    width: 100%;
+    height: 250px;
+    margin-top: 5px;
+}
+
+.offers .cards .card .img_text img {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px 10px 0px 0px;
+}
+
+.offers .cards .card .img_text h4 {
+    position: absolute;
+    font-size: 9px;
+    padding: 10px 15px;
+    margin: 0;
+    bottom: 0;
+    color: white;
+    z-index: 2;
+}
+
+.offers .cards .card .img_text h4::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    background: rgb(255, 255, 255, .1);
+    backdrop-filter: blur(5px);
+    z-index: -1;
+    bottom: 0;
+    left: 0;
+}
+
+.offers .cards .card .cont_bx {
+    width: 99%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid rgb(214, 214, 214);
+    padding: 5px 0px;
+    border-radius: 0px 0px 5px 5px;
+}
+
+.offers .cards .card .cont_bx .price,
+.days {
+    margin: 0px 8px;
+}
+
+.offers .cards .card .cont_bx .price .heart_chat {
+    display: flex;
+    align-items: center;
+}
+
+.offers .cards .card .cont_bx .price .heart_chat i:nth-child(1) {
+    color: red;
+    font-size: 13px;
+    margin-right: 10px;
+}
+
+.offers .cards .card .cont_bx .price .heart_chat i span {
+    color: #000;
+    font-size: 12px;
+    margin-left: 3px;
+    font-style: normal;
+}
+
+.offers .cards .card .cont_bx .price .heart_chat i:nth-child(2) {
+    color: rgb(112, 196, 229);
+    font-size: 13px;
+    margin-right: 10px;
+}
+
+.offers .cards .card .cont_bx .price .info_price {
+    display: flex;
+    align-items: center;
+    margin-top: 3px;
+}
+
+.offers .cards .card .cont_bx .price .info_price a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 700;
+    font-size: 11px;
+    transition: .3s linear;
+    margin-right: 13px;
+}
+
+.offers .cards .card .cont_bx .price .info_price a:hover {
+    color: gray;
+}
+
+.offers .cards .card .cont_bx .price .info_price h4 {
+    margin: 0;
+    font-size: 13px;
+}
+
+.offers .cards .card .cont_bx .days {
+    color: white;
+    background: black;
+    font-size: 8px;
+    border-radius: 50%;
+    padding: 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: .3s linear;
+}
+
+.offers .cards .card .cont_bx .days:hover {
+    transform: rotate(360deg);
+}
+/* Offer Package Section End */
+
+/* Book Section Start */
+.book{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    gap: 1rem;
+    padding: 100px 10% 100px;
+}
+.book-img img{
+    box-shadow: 0px 5px 5px -6px black;
+    width: 90%;
+    display: block;
+    border-radius:50%;
+    cursor: pointer;
+}
+.book-form form{
+    position: relative;
+}
+.book-form h5{
+    margin-bottom: 10px;
+    font-size: 35px;
+   color: aquamarine;
+}
+.book-form form input,
+form textarea,form select{
+    width: 100%;
+    padding: 15px;
+    background: #f4f5fb;
+    color: black;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 5px -6px black;
+    margin-bottom: 10px;
+}
+.book-form textarea{
+    resize: none;
+    height: 200px;
+}
+.book-form .submit{
+    display: inline-block;
+    font-size: 16px;
+    font-weight: 600;
+    background: #f4f5fb;
+    color: black;
+    width: 160px;
+    transition: 0.5s ease;
+    cursor: pointer;
+}
+.book-form .submit:hover{
+    width: 175px;
+}
+@media (max-width:920px){
+    .book{
+        grid-template-columns: 1fr;
+        max-width: 100%;
+    }
+}
+/* Book Section End */
+
+    </style>
+
+
+
+   <body>
+
+    <header>
+
+        <!----Hero Section Start-------->
+        <div class="content">
+            <div class="cont_bx">
+                <h1>The Right Destination For You and Your Family</h1>
+                <p>Creative Taglines have The capability of capturing the attention of potential customer</p>
+                <button>Start Your Search</button>
+            </div>
+            <div class="trip_bx">
+                <div class="search_bx">
+                    <div class="card">
+                        <h4>Location <i class="bi bi-caret-down-fill"></i></h4>
+                        <input type="text" placeholder="Enter Your Destination">
+                    </div>
+                    <div class="card">
+                        <h4>Date<i class="bi bi-caret-down-fill"></i></h4>
+                        <input type="date">
+                    </div>
+                    <div class="card">
+                        <h4>People <i class="bi bi-caret-down-fill"></i></h4>
+                        <input type="number" placeholder="How Many People">
+                    </div>
+                    <input type="button" value="Explore Now">
+                </div>
+                <div class="travel_bx">
+                    <h4>Countries To Travel</h4>
+                    <div class="cards">
+                        <div class="card">
+                            <h3>INDIA<img src="{% static "./Images/india.jpg" %}" alt=""></h3>
+                            <img src="{% static "./Images/bg_1.jpg" %}" alt="">
+                            <div class="btn_city">
+                                <a href="#">Read Now</a>
+                                <h5>Mumbai Central<br><span>$460</span></h5>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <h3>US<img src="{% static "./Images/us flag.jpg" %}" alt=""></h3>
+                            <img src="{% static "./Images/united state.png" %}" alt="">
+                            <div class="btn_city">
+                                <a href="#">Read Now</a>
+                                <h5>NewYork<br><span>$870</span></h5>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <h3>RUSSIA<img src="{% static "./Images/rus_flag.jpeg" %}" alt=""></h3>
+                            <img src="{% static "./Images/back2.webp" %}" alt="">
+                            <div class="btn_city">
+                                <a href="#">Read Now</a>
+                                <h5>Sanpitersburg<br><span>$660</span></h5>
+                            </div>
+                        </div>
+                        <div class="card">
+                            <h3>SPAN<img src="{% static "./Images/span_flag.webp" %}" alt=""></h3>
+                            <img src="{% static "./Images/back1.webp" %}" alt="">
+                            <div class="btn_city">
+                                <a href="#">Read Now</a>
+                                <h5>Barcelona<br><span>$730</span></h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!----Hero Section End-------->
+
+    <!----Our Package Offers Section Start------>
+    <div class="offers">
+        <h1>Visa of People to Foreign Visit</h1>
+        <p>Choose Your Visa Type</p>
+        <div class="cards">
+            <div class="card">
+                <h3>Employment Visa</h3>
+                <div class="img_text">
+                    <img src="{% static "./Images/visa6.jpg" %}" alt="">
+                    <h4>Highly skilled Individuals intending to take up employment</h4>
+                </div>
+                <div class="cont_bx">
+                    <div class="price">
+                        <div class="heart_chat">
+                            <i class="bi bi-heart-fill"><span>86415</span></i>
+                            <i class="bi bi-chat-fill"><span>4586</span></i>
+                        </div>
+                        <div class="info_price">
+                            <a href="#">More Info</a>
+                            <h4>$2648</h4>
+                        </div>
+                    </div>
+                    <div class="days">2 Year <br>Valid</div>
+                </div>
+            </div>
+            <div class="card">
+                <h3>Business Visa</h3>
+                <div class="img_text">
+                    <img src="{% static "./Images/visa7.jpg" %}" alt="">
+                    <h4>	Visiting India for a business purpose</h4>
+                </div>
+                <div class="cont_bx">
+                    <div class="price">
+                        <div class="heart_chat">
+                            <i class="bi bi-heart-fill"><span>86415</span></i>
+                            <i class="bi bi-chat-fill"><span>4586</span></i>
+                        </div>
+                        <div class="info_price">
+                            <a href="#">More Info</a>
+                            <h4>$2648</h4>
+                        </div>
+                    </div>
+                    <div class="days">2 Year <br>Valid</div>
+                </div>
+            </div>
+            <div class="card">
+                <h3>Project Visa</h3>
+                <div class="img_text">
+                    <img src="{% static "./Images/visa8.jpeg" %}" alt="">
+                    <h4>For executing projects in the Power and Steel sectors</h4>
+                </div>
+                <div class="cont_bx">
+                    <div class="price">
+                        <div class="heart_chat">
+                            <i class="bi bi-heart-fill"><span>86415</span></i>
+                            <i class="bi bi-chat-fill"><span>4586</span></i>
+                        </div>
+                        <div class="info_price">
+                            <a href="#">More Info</a>
+                            <h4>$2648</h4>
+                        </div>
+                    </div>
+                    <div class="days">2 Year <br>Valid</div>
+                </div>
+            </div>
+            <div class="card">
+                <h3>"X"/Entry Visa</h3>
+                <div class="img_text">
+                    <img src="{% static "./Images/visa7.jpg" %}" alt="">
+                    <h4>For accompanying families of foreign nationals</h4>
+                </div>
+                <div class="cont_bx">
+                    <div class="price">
+                        <div class="heart_chat">
+                            <i class="bi bi-heart-fill"><span>86415</span></i>
+                            <i class="bi bi-chat-fill"><span>4586</span></i>
+                        </div>
+                        <div class="info_price">
+                            <a href="#">More Info</a>
+                            <h4>$2648</h4>
+                        </div>
+                    </div>
+                    <div class="days">2 Year <br>Valid</div>
+                </div>
+            </div>
+        </div>
+    </div>
+     <!----Our Package Offers Section End------>
+<!-- Book Section Start -->
+    <section class="book" id="book">
+        <div class="book-img">
+            <img src="{% static "./Images/book-img.png" %}" alt="">
+        </div>
+        <div class="book-form">
+            <h5>Apply for Visa</h5>
+            <form action="/VisaDetails/" method="POST">
+                {% csrf_token %}
+                <select name="select">
+				<option>--Select Location--</option>
+				<option>United State</option>
+				<option>China</option>
+				<option>Spane</option>
+				<option>Kanada</option>
+				<option>Dubai</option>
+				</select>
+                <input type="text" name="peoplenumber" placeholder="How Many People" required>
+                <input type="date" name="arrivals"  placeholder="Arrivals" required>
+                <input type="number" name="adhar" placeholder="Adhar Number" required>
+                <textarea name="details" id=""  cols="5" rows="5" placeholder="Enter Your Name & Details"></textarea>
+				<select name="type">
+				<option>--Visa Type--</option>
+				<option>Employment Visa</option>
+				<option>Business Visa</option>
+				<option>Project Visa</option>
+				<option>"X"/Entry Visa</option>
+				</select>
+                <input type="submit" value="Apply Now" class="submit" required>
+            </form>
+        </div>
+    </section>
+    <!-- Book Section End -->
+
+</body>
+{% endblock %}

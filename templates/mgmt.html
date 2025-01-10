@@ -1,0 +1,33 @@
+{% extends "AdminMaster.html" %}
+{% block section %}
+    {% load static %}
+     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css" integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
+<link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css" rel="stylesheet" id="bootstrap-css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <title>Contact Management</title>
+   <div class="row">
+   <div class="col-md-12">
+       <table class="table table-response table-stripped">
+           <tr>
+               <th>Name</th>
+               <th>Mobile Number</th>
+               <th>Email Address</th>
+               <th>Query</th>
+               <th>Delete</th>
+           </tr>
+           {% for i in data %}
+               <tr>
+               <td>{{ i.name }}</td>
+                <td>{{ i.mob }}</td>
+                <td>{{ i.email }}</td>
+                <td>{{ i.query }}</td>
+                <td><a href="#"><span class="fa fa-trash" style="color: red;font-size: 45px;"></span></a></td>
+               </tr>
+           {% endfor %}
+       </table>
+   </div>
+   </div>
+
+{% endblock %}

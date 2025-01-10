@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/64fad5e8a91e863a5c125823/1h9pt76nt';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Style Css Link -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Style Css Link -->
+
+    <!-- Font Awesome Cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Font Awesome Cdn -->
+
+    <!-- Google Font links -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@500&display=swap" rel="stylesheet">
+    <!-- Google Font links -->
+<style>
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    scroll-behavior: smooth;
+    font-family: 'Josefin Sans', sans-serif;
+}
+html::-webkit-scrollbar-track{
+    background: transparent;
+}
+html::-webkit-scrollbar-thumb{
+    background: #f4f5fb;
+    border-radius: 10px;
+}
+html::-webkit-scrollbar{
+    width: 10px;
+}
+
+
+/* Header Start */
+.header{
+    background: transparent;
+    width: 100%;
+}
+.header nav{
+    position: relative;
+    display: flex;
+
+    margin: 0;
+    height: 70px;
+    align-items: center;
+}
+nav .content{
+    display: flex;
+    align-items: center;
+}
+nav .content .links{
+
+    display: flex;
+}
+nav .content .links a img{
+    width: 30px;
+}
+nav .content .links li{
+    list-style: none;
+    line-height: 70px;
+}
+nav .content .links li a,
+nav .content .links li label{
+    color: #f4f5fb;
+    font-size: 18px;
+    padding:  5px;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.fa-cc-visa:before {
+    content: "\f1f0";
+    letter-spacing: 5px;
+}
+.fa-classic, .fa-regular, .fa-solid, .far, .fas {
+    color: black;
+    font-size: 1.4rem;
+    letter-spacing: 9px;
+    font-family: "Font Awesome 6 Free";
+}
+.content .links li label{
+    display: none;
+}
+nav .content .links li a:hover,
+nav .content .links li label:hover{
+
+    background: pink;
+}
+nav .content .links li a, nav .content .links li label {
+    color: black;
+    font-size: 18px;
+    padding: 5px 15px;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+.header .search-icon,
+.header .menu-icon{
+    color: #f4f5fb;
+    font-size: 18px;
+    line-height: 20px;
+    width: 30px;
+    text-align: center;
+    cursor: pointer;
+}
+.header .menu-icon{
+    display: none;
+}
+.header #show-search:checked ~ .search-icon i::before{
+    content: "\f00d";
+}
+.header .search-box{
+    position: absolute;
+    height: 100%;
+    max-width: calc(100% - 50px);
+    width: 100%;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s ease;
+}
+.header #show-search:checked ~ .search-box{
+    opacity: 1;
+    pointer-events: auto;
+}
+.search-box input{
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    font-size: 17px;
+    color: aliceblue;
+
+    padding: 0 100px 0 15px;
+}
+.search-box input::placeholder{
+    color: black;
+}
+.search-box .go-icon{
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    line-height: 60px;
+    width: 70px;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: black;
+    font-size: 20px;
+    cursor: pointer;
+}
+.header input[type="checkbox"]{
+    display: none;
+}
+
+/* Responsive */
+@media screen and (max-width:1250px){
+    .header nav{
+        max-width: 100%;
+ padding: 0px 20px;
+    }
+    nav .content .links{
+
+    }
+    .content .links a{
+        padding: 8px 13px;
+    }
+    .header .search-box{
+        max-width: calc(100% - 100px);
+    }
+    .header .search-box input{
+        padding: 0px 100px 0px 15px;
+    }
+}
+@media screen and (max-width:900px){
+    .header .menu-icon{
+        display: block;
+    }
+    .header #show-menu:checked ~ .menu-icon i::before{
+        content: "\f00d";
+    }
+    nav .content .links{
+        display: block;
+        position: fixed;
+        background: white;
+        height: 100%;
+        width: 100%;
+        top: 70px;
+        left: -100%;
+        margin-left: 0;
+        max-width: 350px;
+        overflow: auto;
+        padding-bottom: 100px;
+        transition: all 0.3s ease;
+    }
+    nav #show-menu:checked ~ .content .links{
+        left: 0%;
+    }
+    .content .links li{
+        margin: 15px 20px;
+    }
+    .content .links li a,
+    .content .links li label{
+        line-height: 40px;
+        font-size: 20px;
+        display: block;
+        padding: 8px 18px;
+        cursor: pointer;
+    }
+    .content .links li a.desktop-link{
+        display: none;
+    }
+}
+/* Responsive */
+
+/* Header End */
+
+
+/* Footer Start */
+#footer{
+    width: 100%;
+    padding: 50px 8% 50px;
+    background-color: black;
+    box-shadow: 10px 10px 10px 10px #f4f5fb;
+}
+.footer-content{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, auto));
+    align-items: center;
+    gap: 0.90rem;
+}
+#footer #row1{
+    position: relative;
+    overflow: hidden;
+}
+#footer #row1 #footer-logo{
+    font-size: 30px;
+    color: #f4f5fb;
+}
+#footer #row1 p{
+    color: #f4f5fb;
+    margin-top: 10px;
+}
+.socail-links{
+    margin-top: 15px;
+}
+.socail-links i{
+    color: #1c0a51;
+    background: #f4f5fb;
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#row2 h3{
+    font-size: 18px;
+    color: #f4f5fb;
+
+}
+#row2 ul{
+    margin-top: 15px;
+}
+#row2 ul li{
+    margin-top: 8px;
+}
+#row2 ul li a{
+    color: #f4f5fb;
+    transition: 0.5s ease;
+}
+#row2 li a:hover{
+    border-bottom: 1px solid #f4f5fb;
+}
+#row3 h3{
+    font-size: 18px;
+    color: #f4f5fb;
+
+}
+#row3 ul{
+    margin-top: 15px;
+}
+#row3 ul li{
+    margin-top: 8px;
+}
+#row3 ul li a{
+    color: #f4f5fb;
+    transition: 0.5s ease;
+}
+#row3 li a:hover{
+    border-bottom: 1px solid #f4f5fb;
+}
+#row4 h3{
+    font-size: 18px;
+    color: #f4f5fb;
+
+}
+#row4 img{
+    width: 180px;
+    cursor: pointer;
+}
+/* Footer End */
+</style>
+</head>
+<body>
+
+    <!-- Header Start -->
+
+    <div class="header">
+        <nav>
+
+            <input type="checkbox" id="show-search">
+            <input type="checkbox" id="show-menu">
+            <label for="show-menu" class="menu-icon"><i class="fas fa-bars"></i></label>
+
+            <div class="content">
+
+                <div class="logo">
+                    <div class="logo"><a href="index.html"><img src="{% static "./Images/logo.png" %}"alt=""></a></div>
+                </div>
+                <ul class="links">
+                    <li><a href="/"><i class="fa-solid fa-house"style="font-size: 18px"></i>Home</a></li>
+                    <li><a href="/contact" target="_blank"><i class="fa-solid fa-address-book"style="font-size: 18px"></i>Contact Us</a></li>
+                    <li><a href="/visapolicy" target="_blank"><i class="fa-brands fa-cc-visa"style="font-size: 18px"></i>Visa Policy</a></li>
+                    <li><a href="/road" target="_blank"><i class="fa-solid fa-road"style="font-size: 18px"></i>Road</a></li>
+                    <li><a href="/train" target="_blank"><i class="fa-solid fa-train" style="font-size: 18px"></i>Train</a></li>
+                     <li><a href="/flight" target="_blank"><i class="fa-solid fa-plane-departure"style="font-size: 18px"></i>Flight</a></li>
+                     <li><a href="/regoins" target="_blank"><i class="fa-solid fa-gopuram"style="font-size: 18px"></i>Religion</a></li>
+                     <li><a href="/foreign" target="_blank"><i class="fa-solid fa-flag-usa"style="font-size: 18px"></i>Foreign</a></li>
+                    <li><a href="/besttime" target="_blank"><i class="fa-solid fa-clock"style="font-size: 18px"></i>Best Time</a></li>
+                    <li><a href="/login" target="_blank"><i class="fa-solid fa-right-to-bracket"style="font-size: 18px"></i>Log In</a></li>
+                     <li><a href="/feedback" target="_blank"><i class="fa-solid fa-comment"style="font-size: 18px"></i>Review</a></li>
+
+                </ul>
+            </div>
+            <label for="show-search" class="search-icon"><i class="fas fa-search"></i></label>
+            <form action="#" class="search-box">
+                <input type="text" placeholder="Search" required>
+                <button type="submit" class="go-icon"><i class="fas fa-long-arrow-alt-right"></i></button>
+            </form>
+
+
+        </nav>
+    </div>
+
+    <!-- Header End -->
+
+
+<section class="py-5 text-center">
+    <div class="container">
+        {% block section %}
+
+        {% endblock section %}
+    </div>
+</section>
+
+
+
+    <footer id="footer">
+        <div class="footer-content">
+            <div class="row" id="row1">
+                <a href="#" id="footer-logo">Travel Agency</a>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Reiciendis ratione voluptatem asperiores minima quidem quibusdam tenetur eligendi eaque incidunt. Laudantium?</p>
+                <div class="socail-links">
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-brands fa-facebook-f"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <i class="fa-brands fa-youtube"></i>
+                    <i class="fa-brands fa-pinterest-p"></i>
+                </div>
+            </div>
+            <div class="row" id="row2">
+                <h3>UseFull Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Packages</a></li>
+                    <li><a href="#">Book</a></li>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Contact us</a></li>
+                </ul>
+            </div>
+            <div class="row" id="row3">
+                <h3>Other Links</h3>
+                <ul>
+                    <li><a href="#">Web Design</a></li>
+                    <li><a href="#">App Design</a></li>
+                    <li><a href="#">Game Design</a></li>
+                    <li><a href="#">Term & Condition</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="row" id="row4">
+                <h3>Download App</h3>
+                <img src="{% static "./Images/app.png" %}"alt="">
+            </div>
+        </div>
+    </footer>
+
+
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js'></script>
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/Swiper/6.4.5/swiper-bundle.min.js'></script><script  src="script.js"></script>
+
+
+
+
+<script>
+
+
+var swiper = new Swiper('.swiper-container', {
+  slidesPerView: 1,
+  spaceBetween: 20,
+  effect: 'fade',
+  loop: true,
+  speed: 300,
+  mousewheel: {
+    invert: false,
+  },
+  pagination: {
+    el: '.swiper-pagination',
+    clickable: true,
+    dynamicBullets: true
+  },
+  // Navigation arrows
+  navigation: {
+    nextEl: '.swiper-button-next',
+    prevEl: '.swiper-button-prev',
+  }
+});
+</script>
+
+</body>
+</html>

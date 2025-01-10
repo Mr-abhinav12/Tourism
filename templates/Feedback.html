@@ -1,0 +1,63 @@
+{% extends "master.html" %}
+{% block section %}
+    <title>Feedback Page</title>
+     <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css" rel="stylesheet" id="bootstrap-css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js"></script>
+    {% load static %}
+    <style>
+    .text-center {
+    text-align: center!important;
+    background: url({% static "Images/flight.jpeg" %});
+         background-size: cover;
+    background-position: center;
+}
+    </style>
+    <script>
+    $(document).ready(function (){
+        $(".ss").click(function (){
+           var n=$(this).attr("data");
+           $("#star").val(n);
+           for(i=1;i<=5;i++)
+           {
+               if(i<=n)
+               {
+                   $("#s"+i).css("color","#EF9B0F");
+               }
+               else
+               {
+                   $("#s"+i).css("color","black");
+               }
+           }
+        })
+    })
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <section>
+<div class="row">
+<div class="col-md-4"></div>
+<div class="col-md-4" style="border: 2px solid blue;padding: 2%;text-align: left;background:url('{% static "Images/feed.png" %}');background-size: cover;background-position: center">
+    <form action="/reviewCode/" method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+        Name<input name="name" class="form-control"/><br>
+        Select Your Picture
+        <input type="file" name="pic" class="form-control"/><br>
+        Rate<br>
+        <span class="fa fa-star ss"  style="font-size: 50px;color:black;margin-left: 2%" id="s1" data="1"></span>
+         <span class="fa fa-star ss " style="font-size: 50px;color:black;margin-left: 2%" id="s2"data="2"></span>
+         <span class="fa fa-star ss"  style="font-size: 50px;color:black;margin-left: 2%" id="s3"data="3"></span>
+         <span class="fa fa-star ss"  style="font-size: 50px;color:black;margin-left: 2%" id="s4"data="4"></span>
+         <span class="fa fa-star ss"  style="font-size: 50px;color:black;margin-left: 2%" id="s5"data="5"></span>
+        <br><br>
+        <input type="hidden" id="star" name="star"/>
+        Comments
+        <textarea class="form-control" name="comment"></textarea>
+        <br><br>
+        <button class="btn btn-success">Submit</button>
+    </form>
+
+</div>
+<div class="col-md-4"></div>
+</div>
+    </section>
+{% endblock %}
